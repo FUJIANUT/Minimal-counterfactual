@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "name": "uci_congressional_votes_1984",
+  "n_agents": 435,
+  "n_issues": 16,
+  "missing_fraction": 0.056321839080459735,
+  "rating_values": [
+    -1,
+    0,
+    1
+  ],
+  "files": {
+    "matrix": "matrix.npz",
+    "agents": "agents.csv",
+    "issues": "issues.csv",
+    "validation": "validation.json"
+  },
+  "provenance": {
+    "source": {
+      "name": "Congressional Voting Records",
+      "url": "https://archive.ics.uci.edu/static/public/105/congressional%2Bvoting%2Brecords.zip",
+      "filename": "congressional_voting_records.zip",
+      "landing_page": "https://archive.ics.uci.edu/dataset/105/congressional%2Bvoting%2Brecords",
+      "citation": "Congressional Voting Records [Dataset]. (1987). UCI Machine Learning Repository. https://doi.org/10.24432/C5C01P",
+      "license": "CC BY 4.0"
+    },
+    "raw_filename": "house-votes-84.data",
+    "raw_file_sha256": "c87c14110a5ba91d4a1e313ec7392824458152bf071fa5f5452340488337936e",
+    "unknown_policy": "mask",
+    "ternary_mapping": {
+      "y": 1,
+      "n": -1,
+      "?": 0
+    },
+    "observed_semantics": {
+      "y": true,
+      "n": true,
+      "?": false
+    },
+    "raw_vote_counts": {
+      "?": 392,
+      "n": 3147,
+      "y": 3421
+    },
+    "party_counts": {
+      "democrat": 267,
+      "republican": 168
+    }
+  }
+}

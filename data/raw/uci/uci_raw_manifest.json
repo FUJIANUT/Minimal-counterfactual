@@ -1,0 +1,18 @@
+{
+  "source": {
+    "name": "Congressional Voting Records",
+    "url": "https://archive.ics.uci.edu/static/public/105/congressional%2Bvoting%2Brecords.zip",
+    "filename": "congressional_voting_records.zip",
+    "landing_page": "https://archive.ics.uci.edu/dataset/105/congressional%2Bvoting%2Brecords",
+    "citation": "Congressional Voting Records [Dataset]. (1987). UCI Machine Learning Repository. https://doi.org/10.24432/C5C01P",
+    "license": "CC BY 4.0"
+  },
+  "downloaded_at": "2026-07-11T09:58:49.749048+00:00",
+  "reused_existing_file": false,
+  "bytes": 4318,
+  "sha256": "ffec9d9328f28f151d95d2f8d36fd94ed8d2b0cdd0c9bd284bd8e65031a5e6a6",
+  "extracted_files": [
+    "house-votes-84.data",
+    "house-votes-84.names"
+  ]
+}

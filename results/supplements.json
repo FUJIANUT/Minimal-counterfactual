@@ -1,0 +1,942 @@
+{
+ "timing_stats": {
+  "unga": {
+   "quantile": {
+    "agree_UnitModNR": 20,
+    "UnitModNR_ms": 1.9573,
+    "UnitModNR_iqr_ms": 0.3347,
+    "UnitModNR_max_ms": 2.2668
+   },
+   "illustrative": {
+    "agree_UnitModNR": 20,
+    "UnitModNR_ms": 1.3218,
+    "UnitModNR_iqr_ms": 0.2275,
+    "UnitModNR_max_ms": 1.5904
+   }
+  },
+  "uci": {
+   "quantile": {
+    "agree_UnitModNR": 20,
+    "UnitModNR_ms": 0.0554,
+    "UnitModNR_iqr_ms": 0.0056,
+    "UnitModNR_max_ms": 0.0591
+   },
+   "illustrative": {
+    "agree_UnitModNR": 20,
+    "UnitModNR_ms": 0.0572,
+    "UnitModNR_iqr_ms": 0.0047,
+    "UnitModNR_max_ms": 0.0646
+   }
+  },
+  "R1_slopes": {
+   "ilp_nr_in_m": {
+    "slope": 1.559,
+    "ci95": [
+     1.319,
+     1.798
+    ],
+    "n_points": 7
+   },
+   "unit_mod_nr_in_m": {
+    "slope": 0.994,
+    "ci95": [
+     0.97,
+     1.017
+    ],
+    "n_points": 7
+   }
+  }
+ },
+ "uci_binary": {
+  "thresholds": {
+   "beta": "1/3",
+   "alpha": "5/6"
+  },
+  "all_cr": {
+   "total_cr": 9522,
+   "ternary_feasible": 9522,
+   "binary_feasible": 9307,
+   "binary_infeasible": 215,
+   "equal_optimum_on_both_feasible": 9307,
+   "infeasible_m_counts": {
+    "1": 215
+   },
+   "infeasible_examples": [
+    {
+     "a": "rep_0001",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0002",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0003",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0004",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0005",
+     "b": "rep_0184",
+     "m": 1
+    }
+   ]
+  },
+  "sample_149": {
+   "total_cr": 149,
+   "ternary_feasible": 149,
+   "binary_feasible": 146,
+   "binary_infeasible": 3,
+   "equal_optimum_on_both_feasible": 146,
+   "infeasible_m_counts": {
+    "1": 3
+   },
+   "infeasible_examples": [
+    {
+     "a": "rep_0100",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0157",
+     "b": "rep_0184",
+     "m": 1
+    },
+    {
+     "a": "rep_0184",
+     "b": "rep_0236",
+     "m": 1
+    }
+   ]
+  },
+  "sample_40": {
+   "total_cr": 40,
+   "ternary_feasible": 40,
+   "binary_feasible": 39,
+   "binary_infeasible": 1,
+   "equal_optimum_on_both_feasible": 39,
+   "infeasible_m_counts": {
+    "1": 1
+   },
+   "infeasible_examples": [
+    {
+     "a": "rep_0112",
+     "b": "rep_0184",
+     "m": 1
+    }
+   ]
+  },
+  "overshoot_pair_rep_0112_rep_0184": {
+   "m": 1,
+   "D0": "1",
+   "ternary_nr_status": "OPTIMAL",
+   "ternary_nr_k": 1,
+   "binary_nr_status": "INFEASIBLE",
+   "binary_nr_k": null
+  }
+ },
+ "cost_hard": {
+  "correlated_overshoot": {
+   "n_instances": 30,
+   "m": 60,
+   "zhai_cost_ratio": {
+    "mean": 1.9375,
+    "sd": 0.0098,
+    "median": 1.9381,
+    "min": 1.9212,
+    "max": 1.9587
+   },
+   "csr_cost_ratio": {
+    "mean": 1.6547,
+    "sd": 0.0114,
+    "median": 1.6533,
+    "min": 1.6353,
+    "max": 1.6751
+   },
+   "fptas": {
+    "1/2": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0,
+     "exact_hits": 30
+    },
+    "1/4": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0,
+     "exact_hits": 30
+    },
+    "1/10": {
+     "mean": 1.0,
+     "sd": 0.0,
+     "median": 1.0,
+     "min": 1.0,
+     "max": 1.0,
+     "exact_hits": 30
+    }
+   }
+  },
+  "large_weight_span": {
+   "n_instances": 20,
+   "m": 100,
+   "H_min": 452761557,
+   "H_max": 555398875,
+   "dp_resource_limit_count": 20,
+   "ilp_median_ms": 10.401,
+   "fptas": {
+    "1/2": {
+     "exact_hits": 4,
+     "max_ratio": 1.01274,
+     "median_ms": 8.223
+    },
+    "1/4": {
+     "exact_hits": 10,
+     "max_ratio": 1.00458,
+     "median_ms": 8.372
+    },
+    "1/10": {
+     "exact_hits": 20,
+     "max_ratio": 1.0,
+     "median_ms": 9.155
+    }
+   }
+  }
+ },
+ "unga_salience": {
+  "weight_definition": "1 + n_no + n_abstain",
+  "weight_min": 2,
+  "weight_median": 26.0,
+  "weight_max": 111,
+  "thresholds": {
+   "beta": "1187/10341",
+   "alpha": "2767/4798",
+   "region_counts": {
+    "AR": 6176,
+    "NR": 10499,
+    "CR": 1853
+   }
+  },
+  "nic_usa_unweighted": {
+   "k_AR": 478,
+   "m": 624,
+   "share_AR": 0.766,
+   "log10_supports": 11.28,
+   "forced_issues": 0
+  },
+  "nic_usa_salience": {
+   "D0": 0.8989176747147265,
+   "k_AR": 293,
+   "m": 624,
+   "share_AR": 0.4696,
+   "ilp_AR": 293,
+   "k_NR_ilp": 89,
+   "unique_support": false,
+   "n_min_supports": null,
+   "log10_supports": null,
+   "forced_issues": 216,
+   "forced_frac": 0.7372
+  },
+  "sample_summary": {
+   "n_pairs": 40,
+   "ar_greedy_costdp_ilp_agree": 40,
+   "nr_solver_of_record": "ILP",
+   "nr_griddp_checked": 5,
+   "nr_griddp_solved": 3,
+   "nr_griddp_agree_with_ilp": 3,
+   "nr_griddp_crosscheck": [
+    {
+     "a": "IDN",
+     "b": "MKD",
+     "H": 19192,
+     "griddp_status": "OPTIMAL",
+     "griddp_message": "",
+     "agrees_with_ilp": true
+    },
+    {
+     "a": "EST",
+     "b": "MOZ",
+     "H": 19803,
+     "griddp_status": "OPTIMAL",
+     "griddp_message": "",
+     "agrees_with_ilp": true
+    },
+    {
+     "a": "AUS",
+     "b": "BGD",
+     "H": 20747,
+     "griddp_status": "RESOURCE_LIMIT",
+     "griddp_message": "scaled total weight 20747 exceeds max_total=20000",
+     "agrees_with_ilp": false
+    },
+    {
+     "a": "CAN",
+     "b": "TZA",
+     "H": 17953,
+     "griddp_status": "OPTIMAL",
+     "griddp_message": "",
+     "agrees_with_ilp": true
+    },
+    {
+     "a": "JPN",
+     "b": "NIC",
+     "H": 20425,
+     "griddp_status": "RESOURCE_LIMIT",
+     "griddp_message": "scaled total weight 20425 exceeds max_total=20000",
+     "agrees_with_ilp": false
+    }
+   ],
+   "median_share_AR": 0.2992,
+   "median_share_NR": 0.0177,
+   "median_forced_frac": 0.8058,
+   "unique_support_count": 1,
+   "log10_supports_computed": 0,
+   "median_log10_supports": null
+  }
+ },
+ "wall_seconds_last_run": 1.6,
+ "safe_unga": {
+  "can_prk_ar_updated": {
+   "status": "TIME_LIMIT_UPPER_BOUND",
+   "cost": 410,
+   "lower_bound": 233,
+   "bystander_changes": 37,
+   "seconds": 120.413,
+   "source": "h_min witness (verified feasible at cost 410); cost_cap<=410 MILP timed out without improvement"
+  },
+  "nic_usa_balanced_safe": {
+   "AR": {
+    "c_loc": 445,
+    "unconstrained_h_dagger": 41,
+    "balanced_status": "TIME_LIMIT_FEASIBLE",
+    "balanced_h_dagger": 44,
+    "balanced_lb": 43,
+    "balanced_cost": 445,
+    "balanced_sides": {
+     "USA": 223,
+     "NIC": 222
+    }
+   },
+   "NR": {
+    "c_loc": 301,
+    "unconstrained_h_dagger": 1,
+    "balanced_status": "OPTIMAL",
+    "balanced_h_dagger": 41,
+    "balanced_lb": 41,
+    "balanced_cost": 301,
+    "balanced_sides": {
+     "USA": 151,
+     "NIC": 150
+    }
+   }
+  },
+  "equal_cost_side_and_support_distribution": [
+   {
+    "a": "NIC",
+    "b": "USA",
+    "k_loc": 445,
+    "default_a": 150,
+    "swapped_b": 135,
+    "balanced_support": 149,
+    "random_20_min": 148,
+    "random_20_median": 149.0,
+    "random_20_max": 149,
+    "h_dagger": 41
+   },
+   {
+    "a": "IRN",
+    "b": "ISR",
+    "k_loc": 393,
+    "default_a": 155,
+    "swapped_b": 146,
+    "balanced_support": 154,
+    "random_20_min": 146,
+    "random_20_median": 153.5,
+    "random_20_max": 154,
+    "h_dagger": 46
+   },
+   {
+    "a": "FSM",
+    "b": "SYR",
+    "k_loc": 337,
+    "default_a": 136,
+    "swapped_b": 166,
+    "balanced_support": 112,
+    "random_20_min": 110,
+    "random_20_median": 128.0,
+    "random_20_max": 143,
+    "h_dagger": 2
+   },
+   {
+    "a": "NRU",
+    "b": "RUS",
+    "k_loc": 326,
+    "default_a": 95,
+    "swapped_b": 24,
+    "balanced_support": 53,
+    "random_20_min": 32,
+    "random_20_median": 83.0,
+    "random_20_max": 104,
+    "h_dagger": 1
+   },
+   {
+    "a": "CAN",
+    "b": "PRK",
+    "k_loc": 233,
+    "default_a": 120,
+    "swapped_b": 94,
+    "balanced_support": 163,
+    "random_20_min": 157,
+    "random_20_median": 165.0,
+    "random_20_max": 171,
+    "h_dagger": 45
+   },
+   {
+    "a": "JOR",
+    "b": "USA",
+    "k_loc": 401,
+    "default_a": 186,
+    "swapped_b": 180,
+    "balanced_support": 181,
+    "random_20_min": 160,
+    "random_20_median": 184.5,
+    "random_20_max": 194,
+    "h_dagger": 105
+   },
+   {
+    "a": "AUS",
+    "b": "BDI",
+    "k_loc": 174,
+    "default_a": 92,
+    "swapped_b": 113,
+    "balanced_support": 181,
+    "random_20_min": 179,
+    "random_20_median": 182.0,
+    "random_20_max": 184,
+    "h_dagger": 87
+   },
+   {
+    "a": "HTI",
+    "b": "ISR",
+    "k_loc": 339,
+    "default_a": 169,
+    "swapped_b": 165,
+    "balanced_support": 124,
+    "random_20_min": 105,
+    "random_20_median": 121.0,
+    "random_20_max": 129,
+    "h_dagger": 89
+   },
+   {
+    "a": "PNG",
+    "b": "SYR",
+    "k_loc": 195,
+    "default_a": 48,
+    "swapped_b": 29,
+    "balanced_support": 26,
+    "random_20_min": 25,
+    "random_20_median": 33.0,
+    "random_20_max": 45,
+    "h_dagger": 3
+   },
+   {
+    "a": "LIE",
+    "b": "SYR",
+    "k_loc": 211,
+    "default_a": 56,
+    "swapped_b": 56,
+    "balanced_support": 93,
+    "random_20_min": 87,
+    "random_20_median": 93.0,
+    "random_20_max": 95,
+    "h_dagger": 46
+   }
+  ],
+  "mask_policy_safe_unga_10_pairs": {
+   "thresholds": {
+    "beta": "13/174",
+    "alpha": "381/1106"
+   },
+   "time_limit_s": 60,
+   "tested_cr_pairs": 9,
+   "non_cr_under_mask": [
+    {
+     "a": "PNG",
+     "b": "SYR",
+     "D0_mask": "335/974",
+     "D0_mask_float": 0.3439,
+     "region_mask": "NR"
+    }
+   ],
+   "rows": [
+    {
+     "a": "NIC",
+     "b": "USA",
+     "target": "AR",
+     "m_pair": 624,
+     "c_loc": 478,
+     "default_changes": 147,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 8,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 8,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "NIC",
+     "b": "USA",
+     "target": "NR",
+     "m_pair": 624,
+     "c_loc": 310,
+     "default_changes": 144,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 1,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 1,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "IRN",
+     "b": "ISR",
+     "target": "AR",
+     "m_pair": 563,
+     "c_loc": 408,
+     "default_changes": 150,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 8,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 8,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "IRN",
+     "b": "ISR",
+     "target": "NR",
+     "m_pair": 563,
+     "c_loc": 253,
+     "default_changes": 144,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 1,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 1,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "FSM",
+     "b": "SYR",
+     "target": "AR",
+     "m_pair": 380,
+     "c_loc": 228,
+     "default_changes": 128,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 5,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 5,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "FSM",
+     "b": "SYR",
+     "target": "NR",
+     "m_pair": 380,
+     "c_loc": 109,
+     "default_changes": 95,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 142,
+     "h_dagger": 2,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 2,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "NRU",
+     "b": "RUS",
+     "target": "AR",
+     "m_pair": 309,
+     "c_loc": 163,
+     "default_changes": 42,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 168,
+     "h_dagger": 2,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 2,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "NRU",
+     "b": "RUS",
+     "target": "NR",
+     "m_pair": 309,
+     "c_loc": 67,
+     "default_changes": 21,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 67,
+     "h_dagger": 0,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 0,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "CAN",
+     "b": "PRK",
+     "target": "AR",
+     "m_pair": 590,
+     "c_loc": 271,
+     "default_changes": 114,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 12,
+     "h_dagger_status": "TIME_LIMIT_FEASIBLE",
+     "h_dagger_lb": 2,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "CAN",
+     "b": "PRK",
+     "target": "NR",
+     "m_pair": 590,
+     "c_loc": 84,
+     "default_changes": 68,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 84,
+     "h_dagger": 0,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 0,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "JOR",
+     "b": "USA",
+     "target": "AR",
+     "m_pair": 639,
+     "c_loc": 440,
+     "default_changes": 185,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 163,
+     "h_dagger_status": "TIME_LIMIT_FEASIBLE",
+     "h_dagger_lb": 107,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "JOR",
+     "b": "USA",
+     "target": "NR",
+     "m_pair": 639,
+     "c_loc": 268,
+     "default_changes": 181,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 268,
+     "h_dagger": 0,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 0,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "AUS",
+     "b": "BDI",
+     "target": "AR",
+     "m_pair": 557,
+     "c_loc": 199,
+     "default_changes": 65,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 63,
+     "h_dagger_status": "TIME_LIMIT_FEASIBLE",
+     "h_dagger_lb": 42,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "AUS",
+     "b": "BDI",
+     "target": "NR",
+     "m_pair": 557,
+     "c_loc": 28,
+     "default_changes": 39,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 28,
+     "h_dagger": 0,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 0,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "HTI",
+     "b": "ISR",
+     "target": "AR",
+     "m_pair": 499,
+     "c_loc": 316,
+     "default_changes": 185,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 93,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 93,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "HTI",
+     "b": "ISR",
+     "target": "NR",
+     "m_pair": 499,
+     "c_loc": 162,
+     "default_changes": 131,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 162,
+     "h_dagger": 0,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 0,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "LIE",
+     "b": "SYR",
+     "target": "AR",
+     "m_pair": 521,
+     "c_loc": 199,
+     "default_changes": 36,
+     "hard_status": "INFEASIBLE",
+     "hard_cost": null,
+     "h_dagger": 18,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 18,
+     "unclassified_incident": 0
+    },
+    {
+     "a": "LIE",
+     "b": "SYR",
+     "target": "NR",
+     "m_pair": 521,
+     "c_loc": 24,
+     "default_changes": 5,
+     "hard_status": "OPTIMAL",
+     "hard_cost": 28,
+     "h_dagger": 2,
+     "h_dagger_status": "OPTIMAL",
+     "h_dagger_lb": 2,
+     "unclassified_incident": 0
+    }
+   ]
+  }
+ },
+ "safe_uci": {
+  "n_rows": 20,
+  "h_dagger_optimal": 4,
+  "h_min_optimal": 1,
+  "h_dagger_le_default": 20,
+  "h_dagger_changes_le_default": 20
+ },
+ "closed_form_lp": {
+  "unit_mod_nr_full": {
+   "unga": {
+    "sample_agree_griddp_and_ilp": 146,
+    "sample_pairs": 146,
+    "all_cr_feasible": 1853,
+    "all_cr_pairs": 1853,
+    "all_cr_total_solve_s": 2.611
+   },
+   "uci": {
+    "sample_agree_griddp_and_ilp": 149,
+    "sample_pairs": 149,
+    "all_cr_feasible": 9522,
+    "all_cr_pairs": 9522,
+    "all_cr_total_solve_s": 0.521
+   }
+  },
+  "lp_bound_overhead": {
+   "unga": {
+    "n_pairs": 38,
+    "lp_median_ms": 3.643,
+    "lp_iqr_ms": 0.708,
+    "lp_max_ms": 5.558,
+    "nolp_eps_half_exact": 38,
+    "nolp_eps_half_max_ratio": 1.0,
+    "nolp_eps_half_median_ms": 4596.71,
+    "nolp_eps_half_iqr_ms": 4195.33,
+    "nolp_runs_per_pair": 1,
+    "nolp_max_states": 100000000000,
+    "nolp_failed": 0
+   },
+   "uci": {
+    "n_pairs": 40,
+    "lp_median_ms": 0.144,
+    "lp_iqr_ms": 0.02,
+    "lp_max_ms": 0.176,
+    "nolp_eps_half_exact": 40,
+    "nolp_eps_half_max_ratio": 1.0,
+    "nolp_eps_half_median_ms": 0.83,
+    "nolp_eps_half_iqr_ms": 0.11,
+    "nolp_runs_per_pair": 1,
+    "nolp_max_states": 100000000000,
+    "nolp_failed": 0
+   }
+  },
+  "equal_cost_side_and_support_nr": [
+   {
+    "a": "NIC",
+    "b": "USA",
+    "k_loc": 301,
+    "default_sides": {
+     "a": 301
+    },
+    "default": 147,
+    "swapped": 10,
+    "alternating": 83,
+    "random_20_min": 65,
+    "random_20_median": 73.0,
+    "random_20_max": 136,
+    "h_dagger": 1
+   },
+   {
+    "a": "IRN",
+    "b": "ISR",
+    "k_loc": 249,
+    "default_sides": {
+     "a": 249
+    },
+    "default": 150,
+    "swapped": 21,
+    "alternating": 64,
+    "random_20_min": 60,
+    "random_20_median": 65.5,
+    "random_20_max": 72,
+    "h_dagger": 1
+   },
+   {
+    "a": "FSM",
+    "b": "SYR",
+    "k_loc": 122,
+    "default_sides": {
+     "a": 122
+    },
+    "default": 103,
+    "swapped": 20,
+    "alternating": 64,
+    "random_20_min": 24,
+    "random_20_median": 44.5,
+    "random_20_max": 80,
+    "h_dagger": 2
+   },
+   {
+    "a": "NRU",
+    "b": "RUS",
+    "k_loc": 88,
+    "default_sides": {
+     "a": 88
+    },
+    "default": 23,
+    "swapped": 8,
+    "alternating": 20,
+    "random_20_min": 9,
+    "random_20_median": 15.0,
+    "random_20_max": 46,
+    "h_dagger": 0
+   },
+   {
+    "a": "CAN",
+    "b": "PRK",
+    "k_loc": 80,
+    "default_sides": {
+     "a": 80
+    },
+    "default": 94,
+    "swapped": 53,
+    "alternating": 88,
+    "random_20_min": 62,
+    "random_20_median": 83.0,
+    "random_20_max": 101,
+    "h_dagger": 3
+   },
+   {
+    "a": "JOR",
+    "b": "USA",
+    "k_loc": 257,
+    "default_sides": {
+     "a": 257
+    },
+    "default": 178,
+    "swapped": 99,
+    "alternating": 149,
+    "random_20_min": 115,
+    "random_20_median": 126.5,
+    "random_20_max": 145,
+    "h_dagger": 1
+   },
+   {
+    "a": "AUS",
+    "b": "BDI",
+    "k_loc": 21,
+    "default_sides": {
+     "a": 21
+    },
+    "default": 35,
+    "swapped": 67,
+    "alternating": 44,
+    "random_20_min": 38,
+    "random_20_median": 50.5,
+    "random_20_max": 79,
+    "h_dagger": 2
+   },
+   {
+    "a": "HTI",
+    "b": "ISR",
+    "k_loc": 164,
+    "default_sides": {
+     "a": 164
+    },
+    "default": 118,
+    "swapped": 9,
+    "alternating": 95,
+    "random_20_min": 93,
+    "random_20_median": 95.0,
+    "random_20_max": 96,
+    "h_dagger": 1
+   },
+   {
+    "a": "PNG",
+    "b": "SYR",
+    "k_loc": 7,
+    "default_sides": {
+     "a": 7
+    },
+    "default": 4,
+    "swapped": 2,
+    "alternating": 5,
+    "random_20_min": 1,
+    "random_20_median": 2.0,
+    "random_20_max": 4,
+    "h_dagger": 0
+   },
+   {
+    "a": "LIE",
+    "b": "SYR",
+    "k_loc": 27,
+    "default_sides": {
+     "a": 27
+    },
+    "default": 13,
+    "swapped": 8,
+    "alternating": 7,
+    "random_20_min": 4,
+    "random_20_median": 6.0,
+    "random_20_max": 8,
+    "h_dagger": 1
+   }
+  ]
+ }
+}

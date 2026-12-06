@@ -1,0 +1,132 @@
+{
+ "thresholds": {
+  "beta": "183/1300",
+  "alpha": "118/325"
+ },
+ "time_limit_s": 300,
+ "frontiers": [
+  {
+   "a": "FSM",
+   "b": "SYR",
+   "target": "NR",
+   "c_loc": 122,
+   "points": [
+    {
+     "h": 0,
+     "status": "OPTIMAL",
+     "cost": 155,
+     "bystander_changes": 0,
+     "source": "log"
+    },
+    {
+     "h": 1,
+     "status": "OPTIMAL",
+     "cost": 125,
+     "bystander_changes": 1,
+     "source": "log"
+    },
+    {
+     "h": 2,
+     "status": "OPTIMAL",
+     "cost": 122,
+     "bystander_changes": 2,
+     "source": "log"
+    }
+   ]
+  },
+  {
+   "a": "CAN",
+   "b": "PRK",
+   "target": "NR",
+   "c_loc": 80,
+   "points": [
+    {
+     "h": 0,
+     "status": "OPTIMAL",
+     "cost": 93,
+     "bystander_changes": 0,
+     "source": "log"
+    },
+    {
+     "h": 1,
+     "status": "TIME_LIMIT_FEASIBLE",
+     "cost": 92,
+     "bystander_changes": 1,
+     "source": "log"
+    },
+    {
+     "h": 2,
+     "status": "TIME_LIMIT_FEASIBLE",
+     "cost": 86,
+     "lower_bound": 80,
+     "bystander_changes": 2,
+     "seconds": 300.4
+    },
+    {
+     "h": 3,
+     "status": "OPTIMAL",
+     "cost": 80,
+     "lower_bound": 80,
+     "bystander_changes": 3,
+     "seconds": 211.0
+    }
+   ]
+  },
+  {
+   "a": "AUS",
+   "b": "BDI",
+   "target": "NR",
+   "c_loc": 21,
+   "points": [
+    {
+     "h": 0,
+     "status": "OPTIMAL",
+     "cost": 22,
+     "lower_bound": 22,
+     "bystander_changes": 0,
+     "seconds": 5.4
+    },
+    {
+     "h": 1,
+     "status": "OPTIMAL",
+     "cost": 22,
+     "lower_bound": 22,
+     "bystander_changes": 0,
+     "seconds": 19.4
+    },
+    {
+     "h": 2,
+     "status": "OPTIMAL",
+     "cost": 21,
+     "lower_bound": 21,
+     "bystander_changes": 2,
+     "seconds": 19.5
+    }
+   ]
+  },
+  {
+   "a": "LIE",
+   "b": "SYR",
+   "target": "NR",
+   "c_loc": 27,
+   "points": [
+    {
+     "h": 0,
+     "status": "OPTIMAL",
+     "cost": 33,
+     "lower_bound": 33,
+     "bystander_changes": 0,
+     "seconds": 3.9
+    },
+    {
+     "h": 1,
+     "status": "OPTIMAL",
+     "cost": 27,
+     "lower_bound": 27,
+     "bystander_changes": 1,
+     "seconds": 7.7
+    }
+   ]
+  }
+ ]
+}

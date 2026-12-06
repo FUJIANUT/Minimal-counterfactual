@@ -1,0 +1,6009 @@
+{
+ "pair": [
+  "NIC",
+  "USA"
+ ],
+ "table": "unga_2020_2025_v5_neutral",
+ "thresholds": {
+  "beta": "183/1300",
+  "alpha": "118/325"
+ },
+ "AR": {
+  "status": "OPTIMAL",
+  "cost": 445,
+  "post_degree": "183/1300",
+  "post_region": "AR",
+  "bystander_changes": 41,
+  "full_table_audited_bystanders": 18527,
+  "full_table_bystander_changes": 41,
+  "sides": {
+   "NIC": 144,
+   "USA": 301
+  },
+  "actions": [
+   {
+    "issue_index": 0,
+    "issue_id": "3846846",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 1,
+    "issue_id": "3879564",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 2,
+    "issue_id": "3879562",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 3,
+    "issue_id": "3879561",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 8,
+    "issue_id": "3893463",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 9,
+    "issue_id": "3893461",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 10,
+    "issue_id": "3893459",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 11,
+    "issue_id": "3893460",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 13,
+    "issue_id": "3893734",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 14,
+    "issue_id": "3893849",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 15,
+    "issue_id": "3893847",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 16,
+    "issue_id": "3893848",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 18,
+    "issue_id": "3893852",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 19,
+    "issue_id": "3893851",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 20,
+    "issue_id": "3893853",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 21,
+    "issue_id": "3893807",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 22,
+    "issue_id": "3893808",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 25,
+    "issue_id": "3893810",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 27,
+    "issue_id": "3893805",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 30,
+    "issue_id": "3893799",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 31,
+    "issue_id": "3893854",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 34,
+    "issue_id": "3893846",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 36,
+    "issue_id": "3893843",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 37,
+    "issue_id": "3893841",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 39,
+    "issue_id": "3893840",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 41,
+    "issue_id": "3893837",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 42,
+    "issue_id": "3893838",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 43,
+    "issue_id": "3893836",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 47,
+    "issue_id": "3893828",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 49,
+    "issue_id": "3894285",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 51,
+    "issue_id": "3894284",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 52,
+    "issue_id": "3894323",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 53,
+    "issue_id": "3894258",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 55,
+    "issue_id": "3894274",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 56,
+    "issue_id": "3894273",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 57,
+    "issue_id": "3894279",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 58,
+    "issue_id": "3894283",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 60,
+    "issue_id": "3894278",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 61,
+    "issue_id": "3894275",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 62,
+    "issue_id": "3894511",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 63,
+    "issue_id": "3894839",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 67,
+    "issue_id": "3894841",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 68,
+    "issue_id": "3894845",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 69,
+    "issue_id": "3894844",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 71,
+    "issue_id": "3894848",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 72,
+    "issue_id": "3894847",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 73,
+    "issue_id": "3894846",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 74,
+    "issue_id": "3894869",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 75,
+    "issue_id": "3894866",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 77,
+    "issue_id": "3894863",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 78,
+    "issue_id": "3894858",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 79,
+    "issue_id": "3894865",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 80,
+    "issue_id": "3895367",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 81,
+    "issue_id": "3895365",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 84,
+    "issue_id": "3895363",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 85,
+    "issue_id": "3895469",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 86,
+    "issue_id": "3895470",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 87,
+    "issue_id": "3895473",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 88,
+    "issue_id": "3895472",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 90,
+    "issue_id": "3895466",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 95,
+    "issue_id": "3896178",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 96,
+    "issue_id": "3896179",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 97,
+    "issue_id": "3897077",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 98,
+    "issue_id": "3897078",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 99,
+    "issue_id": "3897076",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 102,
+    "issue_id": "3926467",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 103,
+    "issue_id": "3928346",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 104,
+    "issue_id": "3929264",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 108,
+    "issue_id": "3930612",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 109,
+    "issue_id": "3949881",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 110,
+    "issue_id": "3949878",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 111,
+    "issue_id": "3949882",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 112,
+    "issue_id": "3950575",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 115,
+    "issue_id": "3950574",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 116,
+    "issue_id": "3950568",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 118,
+    "issue_id": "3950570",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 119,
+    "issue_id": "3950571",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 120,
+    "issue_id": "3950564",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 121,
+    "issue_id": "3950565",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 123,
+    "issue_id": "3950567",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 124,
+    "issue_id": "3950561",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 125,
+    "issue_id": "3950562",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 127,
+    "issue_id": "3950477",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 128,
+    "issue_id": "3950476",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 130,
+    "issue_id": "3950466",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 131,
+    "issue_id": "3950576",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 134,
+    "issue_id": "3950471",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 136,
+    "issue_id": "3950473",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 137,
+    "issue_id": "3950474",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 138,
+    "issue_id": "3950470",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 140,
+    "issue_id": "3950871",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 141,
+    "issue_id": "3950872",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 143,
+    "issue_id": "3950789",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 146,
+    "issue_id": "3950870",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 147,
+    "issue_id": "3950802",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 148,
+    "issue_id": "3950806",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 149,
+    "issue_id": "3950799",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 150,
+    "issue_id": "3950798",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 151,
+    "issue_id": "3950793",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 152,
+    "issue_id": "3950795",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 153,
+    "issue_id": "3950796",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 154,
+    "issue_id": "3951471",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 157,
+    "issue_id": "3951466",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 158,
+    "issue_id": "3951467",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 159,
+    "issue_id": "3951468",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 161,
+    "issue_id": "3951464",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 162,
+    "issue_id": "3951465",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 164,
+    "issue_id": "3951460",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 165,
+    "issue_id": "3951461",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 166,
+    "issue_id": "3951462",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 168,
+    "issue_id": "3951457",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 169,
+    "issue_id": "3951458",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 170,
+    "issue_id": "3951513",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 171,
+    "issue_id": "3951510",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 172,
+    "issue_id": "3951511",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 173,
+    "issue_id": "3951519",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 174,
+    "issue_id": "3951515",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 176,
+    "issue_id": "3951516",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 177,
+    "issue_id": "3951518",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 178,
+    "issue_id": "3951514",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 180,
+    "issue_id": "3952169",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 181,
+    "issue_id": "3952168",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 182,
+    "issue_id": "3952170",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 188,
+    "issue_id": "3967778",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 189,
+    "issue_id": "3976352",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 190,
+    "issue_id": "3979135",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 192,
+    "issue_id": "3990400",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 193,
+    "issue_id": "3993232",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 195,
+    "issue_id": "3994052",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 197,
+    "issue_id": "3995021",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 198,
+    "issue_id": "3996096",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 199,
+    "issue_id": "3996095",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 200,
+    "issue_id": "3996092",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 201,
+    "issue_id": "3996093",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 202,
+    "issue_id": "3996094",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 203,
+    "issue_id": "3996921",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 204,
+    "issue_id": "3996919",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 207,
+    "issue_id": "3996915",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 208,
+    "issue_id": "3996913",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 209,
+    "issue_id": "3996910",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 210,
+    "issue_id": "3996912",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 211,
+    "issue_id": "3996908",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 213,
+    "issue_id": "3996903",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 214,
+    "issue_id": "3996905",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 215,
+    "issue_id": "3996901",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 220,
+    "issue_id": "3996894",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 222,
+    "issue_id": "3996895",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 225,
+    "issue_id": "3996904",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 226,
+    "issue_id": "3996907",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 227,
+    "issue_id": "3996909",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 231,
+    "issue_id": "3996920",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 233,
+    "issue_id": "3996837",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 237,
+    "issue_id": "3997235",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 239,
+    "issue_id": "3997233",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 240,
+    "issue_id": "3997232",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 241,
+    "issue_id": "3997180",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 242,
+    "issue_id": "3997179",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 243,
+    "issue_id": "3997231",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 244,
+    "issue_id": "3997230",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 245,
+    "issue_id": "3997238",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 246,
+    "issue_id": "3997237",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 247,
+    "issue_id": "3997574",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 248,
+    "issue_id": "3997573",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 249,
+    "issue_id": "3997625",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 250,
+    "issue_id": "3997619",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 251,
+    "issue_id": "3997612",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 252,
+    "issue_id": "3997632",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 253,
+    "issue_id": "3997638",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 256,
+    "issue_id": "3997769",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 257,
+    "issue_id": "3997760",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 258,
+    "issue_id": "3997750",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 259,
+    "issue_id": "3997749",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 260,
+    "issue_id": "3997748",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 261,
+    "issue_id": "3997744",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 262,
+    "issue_id": "3997741",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 263,
+    "issue_id": "3997738",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 265,
+    "issue_id": "3997726",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 266,
+    "issue_id": "3997720",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 267,
+    "issue_id": "3997713",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 268,
+    "issue_id": "3997710",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 269,
+    "issue_id": "3997709",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 271,
+    "issue_id": "3999158",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 273,
+    "issue_id": "3999153",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 274,
+    "issue_id": "3999151",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 275,
+    "issue_id": "4003689",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 276,
+    "issue_id": "4003921",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 277,
+    "issue_id": "4009707",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 278,
+    "issue_id": "4014190",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 279,
+    "issue_id": "4014141",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 280,
+    "issue_id": "4014142",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 282,
+    "issue_id": "4020262",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 283,
+    "issue_id": "4025240",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 284,
+    "issue_id": "4025656",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 285,
+    "issue_id": "4025763",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 287,
+    "issue_id": "4028491",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 288,
+    "issue_id": "4029223",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 289,
+    "issue_id": "4029227",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 290,
+    "issue_id": "4029230",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 293,
+    "issue_id": "4029225",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 294,
+    "issue_id": "4029229",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 295,
+    "issue_id": "4029221",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 296,
+    "issue_id": "4029222",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 298,
+    "issue_id": "4029224",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 299,
+    "issue_id": "4029226",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 301,
+    "issue_id": "4029002",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 302,
+    "issue_id": "4029003",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 303,
+    "issue_id": "4029004",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 305,
+    "issue_id": "4029006",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 306,
+    "issue_id": "4029007",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 307,
+    "issue_id": "4029008",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 308,
+    "issue_id": "4029009",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 312,
+    "issue_id": "4029013",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 314,
+    "issue_id": "4029015",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 315,
+    "issue_id": "4029016",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 316,
+    "issue_id": "4029017",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 321,
+    "issue_id": "4029441",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 322,
+    "issue_id": "4029435",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 324,
+    "issue_id": "4029437",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 325,
+    "issue_id": "4029442",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 326,
+    "issue_id": "4029440",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 327,
+    "issue_id": "4029433",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 328,
+    "issue_id": "4029438",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 329,
+    "issue_id": "4029443",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 330,
+    "issue_id": "4029434",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 331,
+    "issue_id": "4029732",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 332,
+    "issue_id": "4030713",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 333,
+    "issue_id": "4030712",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 337,
+    "issue_id": "4031242",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 338,
+    "issue_id": "4031236",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 340,
+    "issue_id": "4030709",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 343,
+    "issue_id": "4030704",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 344,
+    "issue_id": "4030703",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 345,
+    "issue_id": "4030702",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 346,
+    "issue_id": "4030701",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 347,
+    "issue_id": "4030700",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 348,
+    "issue_id": "4030699",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 349,
+    "issue_id": "4030698",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 352,
+    "issue_id": "4030716",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 353,
+    "issue_id": "4030715",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 354,
+    "issue_id": "4030714",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 355,
+    "issue_id": "4031002",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 356,
+    "issue_id": "4031009",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 358,
+    "issue_id": "4031007",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 365,
+    "issue_id": "4045077",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 366,
+    "issue_id": "4046991",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 367,
+    "issue_id": "4048673",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 368,
+    "issue_id": "4050309",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 369,
+    "issue_id": "4053203",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 370,
+    "issue_id": "4053933",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 371,
+    "issue_id": "4061432",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 372,
+    "issue_id": "4064867",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 373,
+    "issue_id": "4064910",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 378,
+    "issue_id": "4068509",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 379,
+    "issue_id": "4067954",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 380,
+    "issue_id": "4067960",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 383,
+    "issue_id": "4067950",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 384,
+    "issue_id": "4068507",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 386,
+    "issue_id": "4067946",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 387,
+    "issue_id": "4067948",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 388,
+    "issue_id": "4067951",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 389,
+    "issue_id": "4068505",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 390,
+    "issue_id": "4067952",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 391,
+    "issue_id": "4068504",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 392,
+    "issue_id": "4068503",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 393,
+    "issue_id": "4068502",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 395,
+    "issue_id": "4068501",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 396,
+    "issue_id": "4067959",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 400,
+    "issue_id": "4068500",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 401,
+    "issue_id": "4068499",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 0,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 405,
+    "issue_id": "4067957",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 406,
+    "issue_id": "4067961",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 409,
+    "issue_id": "4068917",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 410,
+    "issue_id": "4068138",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 411,
+    "issue_id": "4068137",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 412,
+    "issue_id": "4068136",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 414,
+    "issue_id": "4068179",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 417,
+    "issue_id": "4068174",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 418,
+    "issue_id": "4068178",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 419,
+    "issue_id": "4068181",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 420,
+    "issue_id": "4068175",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 421,
+    "issue_id": "4068172",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 422,
+    "issue_id": "4068173",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 423,
+    "issue_id": "4068512",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 424,
+    "issue_id": "4068511",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 425,
+    "issue_id": "4069198",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 426,
+    "issue_id": "4069197",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 430,
+    "issue_id": "4069723",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 431,
+    "issue_id": "4069724",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 432,
+    "issue_id": "4069725",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 433,
+    "issue_id": "4069726",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 434,
+    "issue_id": "4069727",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 435,
+    "issue_id": "4069728",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 436,
+    "issue_id": "4069729",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 437,
+    "issue_id": "4069730",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 439,
+    "issue_id": "4069732",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 440,
+    "issue_id": "4069733",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 441,
+    "issue_id": "4069734",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 442,
+    "issue_id": "4069735",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 443,
+    "issue_id": "4069876",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 445,
+    "issue_id": "4069878",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 446,
+    "issue_id": "4069879",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 447,
+    "issue_id": "4069880",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 448,
+    "issue_id": "4069881",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 449,
+    "issue_id": "4069882",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 450,
+    "issue_id": "4069883",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 451,
+    "issue_id": "4070016",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 456,
+    "issue_id": "4070464",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 460,
+    "issue_id": "4078355",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 461,
+    "issue_id": "4078354",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 462,
+    "issue_id": "4078357",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 463,
+    "issue_id": "4078358",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 466,
+    "issue_id": "4080625",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 468,
+    "issue_id": "4081135",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 469,
+    "issue_id": "4082671",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 471,
+    "issue_id": "4083048",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 472,
+    "issue_id": "4083529",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 473,
+    "issue_id": "4083624",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 474,
+    "issue_id": "4084395",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 476,
+    "issue_id": "4084393",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 477,
+    "issue_id": "4084392",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 481,
+    "issue_id": "4085850",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 482,
+    "issue_id": "4087202",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 483,
+    "issue_id": "4087205",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 484,
+    "issue_id": "4087776",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 487,
+    "issue_id": "4087780",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 488,
+    "issue_id": "4087781",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 489,
+    "issue_id": "4087782",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 490,
+    "issue_id": "4088074",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 491,
+    "issue_id": "4088513",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 492,
+    "issue_id": "4091600",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 495,
+    "issue_id": "4093827",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 496,
+    "issue_id": "4094655",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 497,
+    "issue_id": "4094657",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 499,
+    "issue_id": "4094661",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 500,
+    "issue_id": "4094663",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 501,
+    "issue_id": "4094664",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 503,
+    "issue_id": "4094666",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 507,
+    "issue_id": "4094672",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 509,
+    "issue_id": "4094646",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 510,
+    "issue_id": "4094647",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 512,
+    "issue_id": "4094650",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 513,
+    "issue_id": "4094651",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 514,
+    "issue_id": "4094652",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 516,
+    "issue_id": "4094642",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 517,
+    "issue_id": "4094485",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 520,
+    "issue_id": "4094482",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 521,
+    "issue_id": "4094481",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 522,
+    "issue_id": "4094480",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 523,
+    "issue_id": "4094479",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 524,
+    "issue_id": "4094478",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 525,
+    "issue_id": "4094477",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 526,
+    "issue_id": "4094461",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 530,
+    "issue_id": "4094447",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 531,
+    "issue_id": "4094443",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 533,
+    "issue_id": "4094439",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 534,
+    "issue_id": "4094436",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 535,
+    "issue_id": "4094438",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 536,
+    "issue_id": "4094437",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 537,
+    "issue_id": "4094565",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 538,
+    "issue_id": "4094566",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 539,
+    "issue_id": "4094643",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 540,
+    "issue_id": "4095057",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 542,
+    "issue_id": "4095055",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 543,
+    "issue_id": "4095054",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 546,
+    "issue_id": "4095074",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 547,
+    "issue_id": "4095073",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 548,
+    "issue_id": "4095072",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 549,
+    "issue_id": "4095071",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 551,
+    "issue_id": "4095068",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 553,
+    "issue_id": "4095066",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 554,
+    "issue_id": "4095065",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 555,
+    "issue_id": "4095064",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 556,
+    "issue_id": "4095062",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 558,
+    "issue_id": "4095059",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 559,
+    "issue_id": "4095058",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 561,
+    "issue_id": "4095193",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 565,
+    "issue_id": "4095326",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 566,
+    "issue_id": "4095497",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 567,
+    "issue_id": "4095673",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 568,
+    "issue_id": "4095649",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 569,
+    "issue_id": "4095650",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 570,
+    "issue_id": "4095651",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 571,
+    "issue_id": "4095653",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 572,
+    "issue_id": "4095654",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 573,
+    "issue_id": "4095656",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 574,
+    "issue_id": "4095657",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 575,
+    "issue_id": "4095658",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 576,
+    "issue_id": "4095659",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 577,
+    "issue_id": "4095660",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 578,
+    "issue_id": "4095661",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 579,
+    "issue_id": "4095662",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 580,
+    "issue_id": "4095663",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 581,
+    "issue_id": "4095664",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 585,
+    "issue_id": "4095668",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 586,
+    "issue_id": "4095670",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 587,
+    "issue_id": "4095671",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 588,
+    "issue_id": "4095751",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 589,
+    "issue_id": "4095750",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 590,
+    "issue_id": "4095764",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 591,
+    "issue_id": "4095763",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 592,
+    "issue_id": "4095762",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 594,
+    "issue_id": "4095760",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 596,
+    "issue_id": "4095758",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 597,
+    "issue_id": "4095757",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 598,
+    "issue_id": "4095756",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 599,
+    "issue_id": "4095755",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 600,
+    "issue_id": "4095754",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 601,
+    "issue_id": "4095753",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 603,
+    "issue_id": "4095700",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 604,
+    "issue_id": "4095701",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 605,
+    "issue_id": "4095702",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 606,
+    "issue_id": "4095703",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 607,
+    "issue_id": "4095704",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 608,
+    "issue_id": "4095705",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 609,
+    "issue_id": "4095637",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 610,
+    "issue_id": "4095638",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 611,
+    "issue_id": "4095639",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 612,
+    "issue_id": "4095640",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 613,
+    "issue_id": "4095641",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 615,
+    "issue_id": "4095643",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 616,
+    "issue_id": "4095644",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 618,
+    "issue_id": "4095646",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 620,
+    "issue_id": "4095648",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 622,
+    "issue_id": "4095630",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 624,
+    "issue_id": "4095632",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 625,
+    "issue_id": "4095633",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 626,
+    "issue_id": "4095634",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 627,
+    "issue_id": "4095635",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 629,
+    "issue_id": "4095921",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 631,
+    "issue_id": "4096553",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 632,
+    "issue_id": "4096554",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 633,
+    "issue_id": "4096555",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 635,
+    "issue_id": "4096557",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 636,
+    "issue_id": "4096558",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 637,
+    "issue_id": "4096559",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 638,
+    "issue_id": "4096560",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 639,
+    "issue_id": "4096561",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 640,
+    "issue_id": "4096562",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 641,
+    "issue_id": "4096563",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 643,
+    "issue_id": "4096565",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 645,
+    "issue_id": "4096567",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 646,
+    "issue_id": "4096568",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 647,
+    "issue_id": "4096569",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 648,
+    "issue_id": "4096570",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 649,
+    "issue_id": "4096571",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   }
+  ]
+ },
+ "NR": {
+  "status": "OPTIMAL",
+  "cost": 301,
+  "post_degree": "47/130",
+  "post_region": "NR",
+  "bystander_changes": 1,
+  "full_table_audited_bystanders": 18527,
+  "full_table_bystander_changes": 1,
+  "sides": {
+   "USA": 294,
+   "NIC": 7
+  },
+  "actions": [
+   {
+    "issue_index": 0,
+    "issue_id": "3846846",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 1,
+    "issue_id": "3879564",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 2,
+    "issue_id": "3879562",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 3,
+    "issue_id": "3879561",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 7,
+    "issue_id": "3893462",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 10,
+    "issue_id": "3893459",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 11,
+    "issue_id": "3893460",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 14,
+    "issue_id": "3893849",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 15,
+    "issue_id": "3893847",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 18,
+    "issue_id": "3893852",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 19,
+    "issue_id": "3893851",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 20,
+    "issue_id": "3893853",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 21,
+    "issue_id": "3893807",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 25,
+    "issue_id": "3893810",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 27,
+    "issue_id": "3893805",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 30,
+    "issue_id": "3893799",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 31,
+    "issue_id": "3893854",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 36,
+    "issue_id": "3893843",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 37,
+    "issue_id": "3893841",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 39,
+    "issue_id": "3893840",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 41,
+    "issue_id": "3893837",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 43,
+    "issue_id": "3893836",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 47,
+    "issue_id": "3893828",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 50,
+    "issue_id": "3894287",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 51,
+    "issue_id": "3894284",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 53,
+    "issue_id": "3894258",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 55,
+    "issue_id": "3894274",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 57,
+    "issue_id": "3894279",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 62,
+    "issue_id": "3894511",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 63,
+    "issue_id": "3894839",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 67,
+    "issue_id": "3894841",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 69,
+    "issue_id": "3894844",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 70,
+    "issue_id": "3894843",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 71,
+    "issue_id": "3894848",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 73,
+    "issue_id": "3894846",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 74,
+    "issue_id": "3894869",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 75,
+    "issue_id": "3894866",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 79,
+    "issue_id": "3894865",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 80,
+    "issue_id": "3895367",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 81,
+    "issue_id": "3895365",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 82,
+    "issue_id": "3895366",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 84,
+    "issue_id": "3895363",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 85,
+    "issue_id": "3895469",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 91,
+    "issue_id": "3896183",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 95,
+    "issue_id": "3896178",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 97,
+    "issue_id": "3897077",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 98,
+    "issue_id": "3897078",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 102,
+    "issue_id": "3926467",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 104,
+    "issue_id": "3929264",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 109,
+    "issue_id": "3949881",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 110,
+    "issue_id": "3949878",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 112,
+    "issue_id": "3950575",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 116,
+    "issue_id": "3950568",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 123,
+    "issue_id": "3950567",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 124,
+    "issue_id": "3950561",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 125,
+    "issue_id": "3950562",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 127,
+    "issue_id": "3950477",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 131,
+    "issue_id": "3950576",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 136,
+    "issue_id": "3950473",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 137,
+    "issue_id": "3950474",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 138,
+    "issue_id": "3950470",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 143,
+    "issue_id": "3950789",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 148,
+    "issue_id": "3950806",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 152,
+    "issue_id": "3950795",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 153,
+    "issue_id": "3950796",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 157,
+    "issue_id": "3951466",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 158,
+    "issue_id": "3951467",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 159,
+    "issue_id": "3951468",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 164,
+    "issue_id": "3951460",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 165,
+    "issue_id": "3951461",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 166,
+    "issue_id": "3951462",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 170,
+    "issue_id": "3951513",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 172,
+    "issue_id": "3951511",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 173,
+    "issue_id": "3951519",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 174,
+    "issue_id": "3951515",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 176,
+    "issue_id": "3951516",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 177,
+    "issue_id": "3951518",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 178,
+    "issue_id": "3951514",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 180,
+    "issue_id": "3952169",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 181,
+    "issue_id": "3952168",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 182,
+    "issue_id": "3952170",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 188,
+    "issue_id": "3967778",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 189,
+    "issue_id": "3976352",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 190,
+    "issue_id": "3979135",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 192,
+    "issue_id": "3990400",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 193,
+    "issue_id": "3993232",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 195,
+    "issue_id": "3994052",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 199,
+    "issue_id": "3996095",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 201,
+    "issue_id": "3996093",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 202,
+    "issue_id": "3996094",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 208,
+    "issue_id": "3996913",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 210,
+    "issue_id": "3996912",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 211,
+    "issue_id": "3996908",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 213,
+    "issue_id": "3996903",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 214,
+    "issue_id": "3996905",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 220,
+    "issue_id": "3996894",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 225,
+    "issue_id": "3996904",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 226,
+    "issue_id": "3996907",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 233,
+    "issue_id": "3996837",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 243,
+    "issue_id": "3997231",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 244,
+    "issue_id": "3997230",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 247,
+    "issue_id": "3997574",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 249,
+    "issue_id": "3997625",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 250,
+    "issue_id": "3997619",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 252,
+    "issue_id": "3997632",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 253,
+    "issue_id": "3997638",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 256,
+    "issue_id": "3997769",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 259,
+    "issue_id": "3997749",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 262,
+    "issue_id": "3997741",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 265,
+    "issue_id": "3997726",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 266,
+    "issue_id": "3997720",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 267,
+    "issue_id": "3997713",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 269,
+    "issue_id": "3997709",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 271,
+    "issue_id": "3999158",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 273,
+    "issue_id": "3999153",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 274,
+    "issue_id": "3999151",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 275,
+    "issue_id": "4003689",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 277,
+    "issue_id": "4009707",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 278,
+    "issue_id": "4014190",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 279,
+    "issue_id": "4014141",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 280,
+    "issue_id": "4014142",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 282,
+    "issue_id": "4020262",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 284,
+    "issue_id": "4025656",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 285,
+    "issue_id": "4025763",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 287,
+    "issue_id": "4028491",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 288,
+    "issue_id": "4029223",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 289,
+    "issue_id": "4029227",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 293,
+    "issue_id": "4029225",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 294,
+    "issue_id": "4029229",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 296,
+    "issue_id": "4029222",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 298,
+    "issue_id": "4029224",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 302,
+    "issue_id": "4029003",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 303,
+    "issue_id": "4029004",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 305,
+    "issue_id": "4029006",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 306,
+    "issue_id": "4029007",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 308,
+    "issue_id": "4029009",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 312,
+    "issue_id": "4029013",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 314,
+    "issue_id": "4029015",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 316,
+    "issue_id": "4029017",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 320,
+    "issue_id": "4029436",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 321,
+    "issue_id": "4029441",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 322,
+    "issue_id": "4029435",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 324,
+    "issue_id": "4029437",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 325,
+    "issue_id": "4029442",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 327,
+    "issue_id": "4029433",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 328,
+    "issue_id": "4029438",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 329,
+    "issue_id": "4029443",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 331,
+    "issue_id": "4029732",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 332,
+    "issue_id": "4030713",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 337,
+    "issue_id": "4031242",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 338,
+    "issue_id": "4031236",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 340,
+    "issue_id": "4030709",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 342,
+    "issue_id": "4030705",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 344,
+    "issue_id": "4030703",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 345,
+    "issue_id": "4030702",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 346,
+    "issue_id": "4030701",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 348,
+    "issue_id": "4030699",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 352,
+    "issue_id": "4030716",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 365,
+    "issue_id": "4045077",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 366,
+    "issue_id": "4046991",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 367,
+    "issue_id": "4048673",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 368,
+    "issue_id": "4050309",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 369,
+    "issue_id": "4053203",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 372,
+    "issue_id": "4064867",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 373,
+    "issue_id": "4064910",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 378,
+    "issue_id": "4068509",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 379,
+    "issue_id": "4067954",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 380,
+    "issue_id": "4067960",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 388,
+    "issue_id": "4067951",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 390,
+    "issue_id": "4067952",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 391,
+    "issue_id": "4068504",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 395,
+    "issue_id": "4068501",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 396,
+    "issue_id": "4067959",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 403,
+    "issue_id": "4068498",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 405,
+    "issue_id": "4067957",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 409,
+    "issue_id": "4068917",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 410,
+    "issue_id": "4068138",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 413,
+    "issue_id": "4068176",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 414,
+    "issue_id": "4068179",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 419,
+    "issue_id": "4068181",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 420,
+    "issue_id": "4068175",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 422,
+    "issue_id": "4068173",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 423,
+    "issue_id": "4068512",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 425,
+    "issue_id": "4069198",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 426,
+    "issue_id": "4069197",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 430,
+    "issue_id": "4069723",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 431,
+    "issue_id": "4069724",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 433,
+    "issue_id": "4069726",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 434,
+    "issue_id": "4069727",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 435,
+    "issue_id": "4069728",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 436,
+    "issue_id": "4069729",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 439,
+    "issue_id": "4069732",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 440,
+    "issue_id": "4069733",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 441,
+    "issue_id": "4069734",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 442,
+    "issue_id": "4069735",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 445,
+    "issue_id": "4069878",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 456,
+    "issue_id": "4070464",
+    "agent_index": 127,
+    "agent_id": "NIC",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 460,
+    "issue_id": "4078355",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 461,
+    "issue_id": "4078354",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 463,
+    "issue_id": "4078358",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 466,
+    "issue_id": "4080625",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 468,
+    "issue_id": "4081135",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 469,
+    "issue_id": "4082671",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 471,
+    "issue_id": "4083048",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 472,
+    "issue_id": "4083529",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 474,
+    "issue_id": "4084395",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 476,
+    "issue_id": "4084393",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 477,
+    "issue_id": "4084392",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 483,
+    "issue_id": "4087205",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 485,
+    "issue_id": "4087777",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 487,
+    "issue_id": "4087780",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 488,
+    "issue_id": "4087781",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 496,
+    "issue_id": "4094655",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 500,
+    "issue_id": "4094663",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 501,
+    "issue_id": "4094664",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 503,
+    "issue_id": "4094666",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 504,
+    "issue_id": "4094667",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 507,
+    "issue_id": "4094672",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 508,
+    "issue_id": "4094645",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 510,
+    "issue_id": "4094647",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 513,
+    "issue_id": "4094651",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 516,
+    "issue_id": "4094642",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 517,
+    "issue_id": "4094485",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 520,
+    "issue_id": "4094482",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 521,
+    "issue_id": "4094481",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 522,
+    "issue_id": "4094480",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 525,
+    "issue_id": "4094477",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 531,
+    "issue_id": "4094443",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 533,
+    "issue_id": "4094439",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 535,
+    "issue_id": "4094438",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 536,
+    "issue_id": "4094437",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 537,
+    "issue_id": "4094565",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 539,
+    "issue_id": "4094643",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   },
+   {
+    "issue_index": 541,
+    "issue_id": "4095056",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 543,
+    "issue_id": "4095054",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 546,
+    "issue_id": "4095074",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 547,
+    "issue_id": "4095073",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 549,
+    "issue_id": "4095071",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 550,
+    "issue_id": "4095069",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 553,
+    "issue_id": "4095066",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 554,
+    "issue_id": "4095065",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 555,
+    "issue_id": "4095064",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 556,
+    "issue_id": "4095062",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 557,
+    "issue_id": "4095061",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 561,
+    "issue_id": "4095193",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 565,
+    "issue_id": "4095326",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 567,
+    "issue_id": "4095673",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 568,
+    "issue_id": "4095649",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 569,
+    "issue_id": "4095650",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 570,
+    "issue_id": "4095651",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 573,
+    "issue_id": "4095656",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 574,
+    "issue_id": "4095657",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 575,
+    "issue_id": "4095658",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 576,
+    "issue_id": "4095659",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 577,
+    "issue_id": "4095660",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 578,
+    "issue_id": "4095661",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 580,
+    "issue_id": "4095663",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 581,
+    "issue_id": "4095664",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 585,
+    "issue_id": "4095668",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 586,
+    "issue_id": "4095670",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 587,
+    "issue_id": "4095671",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 588,
+    "issue_id": "4095751",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 589,
+    "issue_id": "4095750",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 590,
+    "issue_id": "4095764",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 591,
+    "issue_id": "4095763",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 592,
+    "issue_id": "4095762",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 594,
+    "issue_id": "4095760",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 596,
+    "issue_id": "4095758",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 597,
+    "issue_id": "4095757",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 598,
+    "issue_id": "4095756",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 599,
+    "issue_id": "4095755",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 600,
+    "issue_id": "4095754",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 601,
+    "issue_id": "4095753",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 603,
+    "issue_id": "4095700",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 604,
+    "issue_id": "4095701",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 606,
+    "issue_id": "4095703",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 607,
+    "issue_id": "4095704",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 608,
+    "issue_id": "4095705",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 609,
+    "issue_id": "4095637",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 610,
+    "issue_id": "4095638",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 611,
+    "issue_id": "4095639",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 615,
+    "issue_id": "4095643",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 617,
+    "issue_id": "4095645",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 618,
+    "issue_id": "4095646",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 620,
+    "issue_id": "4095648",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 623,
+    "issue_id": "4095631",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 624,
+    "issue_id": "4095632",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 626,
+    "issue_id": "4095634",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 629,
+    "issue_id": "4095921",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 630,
+    "issue_id": "4096575",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 633,
+    "issue_id": "4096555",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 635,
+    "issue_id": "4096557",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 636,
+    "issue_id": "4096558",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 637,
+    "issue_id": "4096559",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 639,
+    "issue_id": "4096561",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 640,
+    "issue_id": "4096562",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 641,
+    "issue_id": "4096563",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 643,
+    "issue_id": "4096565",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 644,
+    "issue_id": "4096566",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 645,
+    "issue_id": "4096567",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": -1,
+    "new_rating": 1
+   },
+   {
+    "issue_index": 647,
+    "issue_id": "4096569",
+    "agent_index": 182,
+    "agent_id": "USA",
+    "old_rating": 1,
+    "new_rating": -1
+   }
+  ]
+ }
+}

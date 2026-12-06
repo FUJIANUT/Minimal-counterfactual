@@ -1,0 +1,1215 @@
+{
+ "note": "Matched Safe study (plan E5): local optima versus hard and budgeted MCIE-Safe.",
+ "time_limit_s": 60,
+ "resolve_time_limit_s": 120,
+ "resolve_rule": "h_dagger and h_min solves without proven optimality in the first pass were re-solved once at resolve_time_limit_s; each entry keeps the better incumbent and the larger proven lower bound; cost_at_h_min is solved only where h_min is proven optimal",
+ "uci": {
+  "thresholds": {
+   "beta": "11/32",
+   "alpha": "13/16",
+   "region_counts": {
+    "AR": 32353,
+    "NR": 52549,
+    "CR": 9493
+   }
+  },
+  "n_agents": 435,
+  "n_issues": 16,
+  "n_cr_pairs": 9493,
+  "pairs": [
+   [
+    "top",
+    "rep_0020",
+    "rep_0087"
+   ],
+   [
+    "top",
+    "rep_0026",
+    "rep_0325"
+   ],
+   [
+    "top",
+    "rep_0027",
+    "rep_0039"
+   ],
+   [
+    "top",
+    "rep_0028",
+    "rep_0136"
+   ],
+   [
+    "top",
+    "rep_0030",
+    "rep_0280"
+   ],
+   [
+    "random",
+    "rep_0009",
+    "rep_0092"
+   ],
+   [
+    "random",
+    "rep_0111",
+    "rep_0120"
+   ],
+   [
+    "random",
+    "rep_0026",
+    "rep_0120"
+   ],
+   [
+    "random",
+    "rep_0034",
+    "rep_0245"
+   ],
+   [
+    "random",
+    "rep_0056",
+    "rep_0318"
+   ]
+  ],
+  "rows": [
+   {
+    "kind": "top",
+    "a": "rep_0020",
+    "b": "rep_0087",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 11,
+    "build_s": 0.032,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1196,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1196,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 11,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 316
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 297,
+     "lower_bound": 130,
+     "cost": 11,
+     "bystander_changes": 295,
+     "seconds": 60.016703750006855
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 260,
+     "lower_bound": 122,
+     "cost": 12,
+     "bystander_changes": 260,
+     "seconds": 60.015804500028025
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT",
+     "cost": null,
+     "lower_bound": null,
+     "bystander_changes": null,
+     "seconds": 60.017054041964
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0020",
+    "b": "rep_0087",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 4,
+    "build_s": 0.031,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1197,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1197,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 4,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 203
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 79,
+     "lower_bound": 24,
+     "cost": 4,
+     "bystander_changes": 79,
+     "seconds": 60.017464000033215
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 79,
+     "lower_bound": 13,
+     "cost": 4,
+     "bystander_changes": 79,
+     "seconds": 60.01784495799802
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 4,
+     "lower_bound": 4,
+     "bystander_changes": 85,
+     "seconds": 30.42474162497092
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0026",
+    "b": "rep_0325",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 11,
+    "build_s": 0.032,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1186,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1186,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 303
+    },
+    "default": {
+     "cost": 11,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 318
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.024
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 283,
+     "lower_bound": 127,
+     "cost": 11,
+     "bystander_changes": 280,
+     "seconds": 60.02361620898591
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 283,
+     "lower_bound": 106,
+     "cost": 11,
+     "bystander_changes": 280,
+     "seconds": 60.017102291982155
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 11,
+     "lower_bound": 11,
+     "bystander_changes": 281,
+     "seconds": 0.9583953330293298
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0026",
+    "b": "rep_0325",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 4,
+    "build_s": 0.033,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1187,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1187,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 303
+    },
+    "default": {
+     "cost": 4,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 176
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.025
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 86,
+     "lower_bound": 24,
+     "cost": 4,
+     "bystander_changes": 86,
+     "seconds": 120.02921033406164
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 82,
+     "lower_bound": 20,
+     "cost": 5,
+     "bystander_changes": 82,
+     "seconds": 120.02997925004456
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 4,
+     "lower_bound": 4,
+     "bystander_changes": 89,
+     "seconds": 56.16128604201367
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0027",
+    "b": "rep_0039",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 11,
+    "build_s": 0.033,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1179,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1179,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 296
+    },
+    "default": {
+     "cost": 11,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 313
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.02
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 312,
+     "lower_bound": 144,
+     "cost": 11,
+     "bystander_changes": 295,
+     "seconds": 120.02045341592748
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 275,
+     "lower_bound": 144,
+     "cost": 13,
+     "bystander_changes": 275,
+     "seconds": 120.02035083307419
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 11,
+     "lower_bound": 11,
+     "bystander_changes": 275,
+     "seconds": 42.981634750030935
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0027",
+    "b": "rep_0039",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 4,
+    "build_s": 0.034,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1180,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1180,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 296
+    },
+    "default": {
+     "cost": 4,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 198
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.022
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 69,
+     "lower_bound": 23,
+     "cost": 4,
+     "bystander_changes": 69,
+     "seconds": 60.0266837500385
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 60,
+     "lower_bound": 18,
+     "cost": 6,
+     "bystander_changes": 60,
+     "seconds": 60.026890541950706
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT",
+     "cost": null,
+     "lower_bound": null,
+     "bystander_changes": null,
+     "seconds": 60.018917292007245
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0028",
+    "b": "rep_0136",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 11,
+    "build_s": 0.032,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1196,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1196,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 11,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 316
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 304,
+     "lower_bound": 124,
+     "cost": 11,
+     "bystander_changes": 304,
+     "seconds": 60.02382283395855
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 265,
+     "lower_bound": 119,
+     "cost": 12,
+     "bystander_changes": 261,
+     "seconds": 60.02231920795748
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "cost": 12,
+     "lower_bound": 11,
+     "bystander_changes": 261,
+     "seconds": 60.02636812499259
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0028",
+    "b": "rep_0136",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 4,
+    "build_s": 0.036,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1197,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1197,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 4,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 203
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.025
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 80,
+     "lower_bound": 21,
+     "cost": 4,
+     "bystander_changes": 80,
+     "seconds": 60.018126792041585
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 80,
+     "lower_bound": 17,
+     "cost": 4,
+     "bystander_changes": 80,
+     "seconds": 60.020366583019495
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 4,
+     "lower_bound": 4,
+     "bystander_changes": 85,
+     "seconds": 11.387480875011533
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0030",
+    "b": "rep_0280",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 11,
+    "build_s": 0.033,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1196,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1196,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 11,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 316
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.025
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 264,
+     "lower_bound": 124,
+     "cost": 11,
+     "bystander_changes": 260,
+     "seconds": 60.02093433297705
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 262,
+     "lower_bound": 119,
+     "cost": 11,
+     "bystander_changes": 260,
+     "seconds": 60.021797250024974
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 11,
+     "lower_bound": 11,
+     "bystander_changes": 261,
+     "seconds": 1.8812032499699853
+    }
+   },
+   {
+    "kind": "top",
+    "a": "rep_0030",
+    "b": "rep_0280",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 4,
+    "build_s": 0.033,
+    "D0": "1",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1197,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1197,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 313
+    },
+    "default": {
+     "cost": 4,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 203
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 81,
+     "lower_bound": 28,
+     "cost": 4,
+     "bystander_changes": 81,
+     "seconds": 60.02004954201402
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 81,
+     "lower_bound": 14,
+     "cost": 4,
+     "bystander_changes": 81,
+     "seconds": 60.01908358297078
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT",
+     "cost": null,
+     "lower_bound": null,
+     "bystander_changes": null,
+     "seconds": 60.018404334026854
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0009",
+    "b": "rep_0092",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 10,
+    "build_s": 0.031,
+    "D0": "15/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1193,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1193,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 310
+    },
+    "default": {
+     "cost": 10,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 331
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.025
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 255,
+     "lower_bound": 119,
+     "cost": 10,
+     "bystander_changes": 255,
+     "seconds": 60.01624558295589
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 255,
+     "lower_bound": null,
+     "cost": 10,
+     "bystander_changes": 255,
+     "seconds": 120.069292207947
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 10,
+     "lower_bound": 10,
+     "bystander_changes": 251,
+     "seconds": 0.9016175830038264
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0009",
+    "b": "rep_0092",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 3,
+    "build_s": 0.031,
+    "D0": "15/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1194,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1194,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 310
+    },
+    "default": {
+     "cost": 3,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 137
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.025
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 62,
+     "lower_bound": 38,
+     "cost": 3,
+     "bystander_changes": 62,
+     "seconds": 60.031535999965854
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 62,
+     "lower_bound": 21,
+     "cost": 3,
+     "bystander_changes": 62,
+     "seconds": 60.015336249955
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 3,
+     "lower_bound": 3,
+     "bystander_changes": 62,
+     "seconds": 26.827811916009523
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0111",
+    "b": "rep_0120",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 8,
+    "build_s": 0.032,
+    "D0": "13/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1227,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1227,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 344
+    },
+    "default": {
+     "cost": 8,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 303
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 242,
+     "lower_bound": 106,
+     "cost": 8,
+     "bystander_changes": 242,
+     "seconds": 60.01837704097852
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 242,
+     "lower_bound": 123,
+     "cost": 8,
+     "bystander_changes": 242,
+     "seconds": 60.01813529198989
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 8,
+     "lower_bound": 8,
+     "bystander_changes": 248,
+     "seconds": 49.21484758402221
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0111",
+    "b": "rep_0120",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 1,
+    "build_s": 0.031,
+    "D0": "13/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1228,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1228,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 344
+    },
+    "default": {
+     "cost": 1,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 60
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.022
+    },
+    "h_dagger": {
+     "status": "OPTIMAL",
+     "objective": 33,
+     "lower_bound": 33,
+     "cost": 1,
+     "bystander_changes": 33,
+     "seconds": 0.2597513750079088
+    },
+    "h_min": {
+     "status": "OPTIMAL",
+     "objective": 32,
+     "lower_bound": 32,
+     "cost": 2,
+     "bystander_changes": 32,
+     "seconds": 50.20680404204177
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 2,
+     "lower_bound": 2,
+     "bystander_changes": 32,
+     "seconds": 14.331008916022256
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0026",
+    "b": "rep_0120",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 9,
+    "build_s": 0.031,
+    "D0": "7/8",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1198,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1198,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 315
+    },
+    "default": {
+     "cost": 9,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 315
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.024
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 267,
+     "lower_bound": 133,
+     "cost": 9,
+     "bystander_changes": 267,
+     "seconds": 120.04676462500356
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 267,
+     "lower_bound": 138,
+     "cost": 9,
+     "bystander_changes": 267,
+     "seconds": 60.017418166971765
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 9,
+     "lower_bound": 9,
+     "bystander_changes": 274,
+     "seconds": 18.203438040975016
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0026",
+    "b": "rep_0120",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 2,
+    "build_s": 0.032,
+    "D0": "7/8",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1199,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1199,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 315
+    },
+    "default": {
+     "cost": 2,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 79
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.023
+    },
+    "h_dagger": {
+     "status": "OPTIMAL",
+     "objective": 58,
+     "lower_bound": 58,
+     "cost": 2,
+     "bystander_changes": 58,
+     "seconds": 23.79574362502899
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 58,
+     "lower_bound": 24,
+     "cost": 3,
+     "bystander_changes": 58,
+     "seconds": 120.03487487498205
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 2,
+     "lower_bound": 2,
+     "bystander_changes": 58,
+     "seconds": 1.8467299999902025
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0034",
+    "b": "rep_0245",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 8,
+    "build_s": 0.033,
+    "D0": "13/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1272,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1272,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 389
+    },
+    "default": {
+     "cost": 8,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 286
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.026
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 231,
+     "lower_bound": 111,
+     "cost": 8,
+     "bystander_changes": 231,
+     "seconds": 120.04923449992202
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 231,
+     "lower_bound": 105,
+     "cost": 8,
+     "bystander_changes": 231,
+     "seconds": 60.018476957979146
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT",
+     "cost": null,
+     "lower_bound": null,
+     "bystander_changes": null,
+     "seconds": 60.01637591701001
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0034",
+    "b": "rep_0245",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 1,
+    "build_s": 0.033,
+    "D0": "13/16",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1273,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1273,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 389
+    },
+    "default": {
+     "cost": 1,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 69
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.026
+    },
+    "h_dagger": {
+     "status": "OPTIMAL",
+     "objective": 34,
+     "lower_bound": 34,
+     "cost": 1,
+     "bystander_changes": 34,
+     "seconds": 0.232122499961406
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 33,
+     "lower_bound": 22,
+     "cost": 2,
+     "bystander_changes": 33,
+     "seconds": 60.017430957988836
+    },
+    "cost_at_h_min": {
+     "status": "OPTIMAL",
+     "cost": 2,
+     "lower_bound": 2,
+     "bystander_changes": 30,
+     "seconds": 0.5775330840260722
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0056",
+    "b": "rep_0318",
+    "target": "AR",
+    "local_status": "OPTIMAL",
+    "c_loc": 9,
+    "build_s": 0.032,
+    "D0": "7/8",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1250,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1250,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 367
+    },
+    "default": {
+     "cost": 9,
+     "post_degree": "5/16",
+     "post_region": "AR",
+     "target_reached": true,
+     "bystander_changes": 314
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.022
+    },
+    "h_dagger": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 256,
+     "lower_bound": 118,
+     "cost": 9,
+     "bystander_changes": 252,
+     "seconds": 120.0157872090349
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 231,
+     "lower_bound": 126,
+     "cost": 9,
+     "bystander_changes": 226,
+     "seconds": 60.01559341698885
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT",
+     "cost": null,
+     "lower_bound": null,
+     "bystander_changes": null,
+     "seconds": 60.031730541959405
+    }
+   },
+   {
+    "kind": "random",
+    "a": "rep_0056",
+    "b": "rep_0318",
+    "target": "NR",
+    "local_status": "OPTIMAL",
+    "c_loc": 2,
+    "build_s": 0.032,
+    "D0": "7/8",
+    "size": {
+     "x_variables": 64,
+     "y_variables": 866,
+     "rows_built": 1251,
+     "incident_pairs": 866,
+     "bystander_pairs": 94394,
+     "rows_with_nonzero_x": 1251,
+     "incident_rows_all_zero": 0,
+     "nr_incident_pairs": 367
+    },
+    "default": {
+     "cost": 2,
+     "post_degree": "3/4",
+     "post_region": "NR",
+     "target_reached": true,
+     "bystander_changes": 65
+    },
+    "hard": {
+     "status": "INFEASIBLE",
+     "cost": null,
+     "bystander_changes": null,
+     "post_degree": null,
+     "median_s": 0.022
+    },
+    "h_dagger": {
+     "status": "OPTIMAL",
+     "objective": 48,
+     "lower_bound": 48,
+     "cost": 2,
+     "bystander_changes": 48,
+     "seconds": 108.25636150001083
+    },
+    "h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "objective": 39,
+     "lower_bound": 16,
+     "cost": 3,
+     "bystander_changes": 39,
+     "seconds": 60.01563774998067
+    },
+    "cost_at_h_min": {
+     "status": "TIME_LIMIT_FEASIBLE",
+     "cost": 3,
+     "lower_bound": 2,
+     "bystander_changes": 39,
+     "seconds": 60.01837941701524
+    }
+   }
+  ]
+ },
+ "wall_seconds": 2968.6
+}

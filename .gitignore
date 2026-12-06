@@ -1,0 +1,31 @@
+# Large raw downloads — obtain the full 1946--2025 UNGA CSV from official UNDL record 4060887.
+# The compact 2020--2025 processed matrices in data/processed/ and UCI raw files ARE tracked.
+/data/raw/unga/*.csv
+/data/raw/unga/*.json
+/data/raw/uci/*.zip
+
+# Intermediate per-record dumps and run logs (the summary results/*.json ARE tracked).
+results/*.jsonl
+results/*.csv
+results/*.log
+
+# Python / C / tooling build artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.o
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp

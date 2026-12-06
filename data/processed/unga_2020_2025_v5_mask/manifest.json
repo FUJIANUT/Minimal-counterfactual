@@ -1,0 +1,65 @@
+{
+  "format_version": 1,
+  "name": "unga_2020_2025_v5",
+  "n_agents": 193,
+  "n_issues": 650,
+  "missing_fraction": 0.09056197688322043,
+  "rating_values": [
+    -1,
+    0,
+    1
+  ],
+  "files": {
+    "matrix": "matrix.npz",
+    "agents": "agents.csv",
+    "issues": "issues.csv",
+    "validation": "validation.json"
+  },
+  "provenance": {
+    "landing_page": "https://digitallibrary.un.org/record/4060887/",
+    "version": "Version 5 (February 2026; data through 2025-12-30)",
+    "citation": "United Nations Dag Hammarskjöld Library, General Assembly Voting Data, United Nations, version 5 (February 2026), 2026, downloaded from https://digitallibrary.un.org/record/4060887, [download date]",
+    "terms": "Copyright United Nations; non-commercial use with attribution",
+    "raw_filename": "2026_02_06_ga_voting.csv",
+    "raw_file_sha256": "9b8ddbee7490d9e31aa1b2f852c0b074ff58afd9e4bb67e629bcddbdde7852f1",
+    "automated_download": false,
+    "date_from": "2020-01-01",
+    "date_to": "2025-12-31",
+    "sessions": null,
+    "nonvoting_policy": "mask",
+    "ternary_mapping": {
+      "Y": 1,
+      "N": -1,
+      "A": 0,
+      "X": 0
+    },
+    "observed_semantics": {
+      "Y": true,
+      "N": true,
+      "A": true,
+      "X": false,
+      "pivot_gap": false
+    },
+    "raw_vote_counts_after_filter": {
+      "A": 12002,
+      "N": 8238,
+      "X": 11361,
+      "Y": 93849
+    },
+    "min_issue_observed_fraction": 0.0,
+    "issue_manifest": null,
+    "snapshot_validation": {
+      "status": "PASS",
+      "expected": {
+        "n_agents": 193,
+        "n_issues": 650,
+        "vote_counts": {
+          "A": 12002,
+          "N": 8238,
+          "X": 11361,
+          "Y": 93849
+        }
+      }
+    }
+  }
+}

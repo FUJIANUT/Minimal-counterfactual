@@ -1,0 +1,172 @@
+{
+ "V1_dataset_counts": {
+  "uci_1984_mask": {
+   "agents": 435,
+   "issues": 16,
+   "observed_plus1": 3421,
+   "observed_minus1": 3147,
+   "observed_zero": 0,
+   "unobserved": 392,
+   "unobserved_share": 0.0563
+  },
+  "unga_2020_2025_v5_mask": {
+   "agents": 193,
+   "issues": 650,
+   "observed_plus1": 93849,
+   "observed_minus1": 8238,
+   "observed_zero": 12002,
+   "unobserved": 11361,
+   "unobserved_share": 0.0906
+  }
+ },
+ "V4_kstar": {
+  "unga": {
+   "k_star_equals_m": 0,
+   "k_star_equals_positive_gain_count": 0,
+   "unique_support": 1,
+   "unique_and_k_star_equals_positive_gain_count": 0,
+   "examples": []
+  },
+  "uci": {
+   "k_star_equals_m": 4,
+   "k_star_equals_positive_gain_count": 4,
+   "unique_support": 4,
+   "unique_and_k_star_equals_positive_gain_count": 4,
+   "examples": [
+    [
+     "rep_0041",
+     "rep_0108",
+     2,
+     2
+    ],
+    [
+     "rep_0100",
+     "rep_0184",
+     1,
+     1
+    ],
+    [
+     "rep_0157",
+     "rep_0184",
+     1,
+     1
+    ],
+    [
+     "rep_0184",
+     "rep_0236",
+     1,
+     1
+    ]
+   ]
+  }
+ },
+ "V3_regressions": {
+  "greedy_AR": {
+   "instances": 561,
+   "agree": 561
+  },
+  "griddp_NR": {
+   "instances": 561,
+   "agree": 561
+  },
+  "robust_AR": {
+   "instances": 1683,
+   "agree": 1683
+  },
+  "radius_checks": {
+   "instances": 460,
+   "agree": 460
+  }
+ },
+ "V2_cost_timing_ms": {
+  "unga": {
+   "ILP": {
+    "n": 38,
+    "median": 16.764,
+    "q1": 14.853,
+    "q3": 17.6769,
+    "max": 20.7655
+   },
+   "Cost-DP": {
+    "n": 38,
+    "median": 14.1795,
+    "q1": 12.056,
+    "q3": 15.3753,
+    "max": 17.2121
+   },
+   "FPTAS 1/2": {
+    "n": 38,
+    "median": 34.4319,
+    "q1": 29.7013,
+    "q3": 39.4507,
+    "max": 48.2126
+   },
+   "FPTAS 1/4": {
+    "n": 38,
+    "median": 44.8262,
+    "q1": 38.7951,
+    "q3": 51.4872,
+    "max": 349.8678
+   },
+   "FPTAS 1/10": {
+    "n": 38,
+    "median": 250.7413,
+    "q1": 203.7884,
+    "q3": 287.5949,
+    "max": 383.3904
+   },
+   "FPTAS 1/20": {
+    "n": 38,
+    "median": 307.4436,
+    "q1": 259.1263,
+    "q3": 348.5888,
+    "max": 417.2518
+   }
+  },
+  "uci": {
+   "ILP": {
+    "n": 40,
+    "median": 6.7779,
+    "q1": 6.6797,
+    "q3": 6.9113,
+    "max": 7.1732
+   },
+   "Cost-DP": {
+    "n": 40,
+    "median": 0.4446,
+    "q1": 0.4051,
+    "q3": 0.4731,
+    "max": 0.5351
+   },
+   "FPTAS 1/2": {
+    "n": 40,
+    "median": 0.9091,
+    "q1": 0.8268,
+    "q3": 0.9698,
+    "max": 1.0711
+   },
+   "FPTAS 1/4": {
+    "n": 40,
+    "median": 0.9036,
+    "q1": 0.8207,
+    "q3": 0.9674,
+    "max": 1.0538
+   },
+   "FPTAS 1/10": {
+    "n": 40,
+    "median": 0.9279,
+    "q1": 0.8338,
+    "q3": 0.9725,
+    "max": 1.0598
+   },
+   "FPTAS 1/20": {
+    "n": 40,
+    "median": 0.9527,
+    "q1": 0.864,
+    "q3": 1.0003,
+    "max": 1.0927
+   }
+  }
+ },
+ "wall_seconds": 271.7
+}

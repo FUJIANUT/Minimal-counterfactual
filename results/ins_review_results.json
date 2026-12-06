@@ -1,0 +1,4100 @@
+{
+  "pawlak_middle_east": {
+    "partition_counts": {
+      "AR": 7,
+      "NR": 5,
+      "CR": 3
+    },
+    "pairs": {
+      "Israel--Egypt": [
+        "9/10",
+        "CR"
+      ],
+      "Israel--Palestinians": [
+        "9/10",
+        "CR"
+      ],
+      "Israel--Jordan": [
+        "3/5",
+        "NR"
+      ],
+      "Israel--Syria": [
+        "4/5",
+        "CR"
+      ],
+      "Israel--Saudi Arabia": [
+        "3/5",
+        "NR"
+      ],
+      "Egypt--Palestinians": [
+        "1/5",
+        "AR"
+      ],
+      "Egypt--Jordan": [
+        "1/2",
+        "NR"
+      ],
+      "Egypt--Syria": [
+        "3/10",
+        "AR"
+      ],
+      "Egypt--Saudi Arabia": [
+        "1/2",
+        "NR"
+      ],
+      "Palestinians--Jordan": [
+        "3/10",
+        "AR"
+      ],
+      "Palestinians--Syria": [
+        "3/10",
+        "AR"
+      ],
+      "Palestinians--Saudi Arabia": [
+        "3/10",
+        "AR"
+      ],
+      "Jordan--Syria": [
+        "2/5",
+        "NR"
+      ],
+      "Jordan--Saudi Arabia": [
+        "1/5",
+        "AR"
+      ],
+      "Syria--Saudi Arabia": [
+        "1/5",
+        "AR"
+      ]
+    },
+    "full_table_reducts": [
+      [
+        "t1_palestinian_state",
+        "t2_jordan_river_outpost",
+        "t3_east_jerusalem",
+        "t4_golan_heights",
+        "t5_palestinian_citizenship"
+      ]
+    ],
+    "issue_conflict_scores": {
+      "t1_palestinian_state": 0.4333,
+      "t2_jordan_river_outpost": 0.4333,
+      "t3_east_jerusalem": 0.3333,
+      "t4_golan_heights": 0.5667,
+      "t5_palestinian_citizenship": 0.5667
+    },
+    "target_comparisons": {
+      "Israel--Palestinians": {
+        "d0": "9/10",
+        "ar_unit_k": 3,
+        "nr_unit_k": 2,
+        "ar_mag_cost": 6,
+        "nr_mag_cost": 3,
+        "locked_t1_t3_mod_only_status": "INFEASIBLE",
+        "locked_t1_t3_mod_only_cost": null,
+        "locked_t1_t3_with_del_rew_status": "INFEASIBLE",
+        "locked_t1_t3_with_del_rew_plan": [],
+        "hard_safe_ar": {
+          "milp_status": 2,
+          "seconds": 0.0037537079770118,
+          "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "INFEASIBLE"
+        },
+        "hard_safe_nr": {
+          "milp_status": 0,
+          "seconds": 0.004939083009958267,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 2,
+          "cost": 2,
+          "post_degree": "1/2",
+          "post_region": "NR",
+          "target_reached": true,
+          "bystander_changes": 0,
+          "bystander_worsenings": 0,
+          "bystander_improvements": 0,
+          "actions": [
+            {
+              "issue_index": 1,
+              "issue_id": "t2_jordan_river_outpost",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 2,
+          "y_sum": 0
+        },
+        "min_chg_ar": {
+          "milp_status": 0,
+          "seconds": 0.00421354197897017,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 2,
+          "cost": 4,
+          "post_degree": "3/10",
+          "post_region": "AR",
+          "target_reached": true,
+          "bystander_changes": 2,
+          "bystander_worsenings": 2,
+          "bystander_improvements": 0,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 2,
+              "agent_id": "Palestinians",
+              "old_rating": 1,
+              "new_rating": -1
+            },
+            {
+              "issue_index": 1,
+              "issue_id": "t2_jordan_river_outpost",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": 0
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 2,
+              "agent_id": "Palestinians",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 4,
+              "issue_id": "t5_palestinian_citizenship",
+              "agent_index": 2,
+              "agent_id": "Palestinians",
+              "old_rating": 0,
+              "new_rating": 1
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 2,
+          "y_sum": 2
+        },
+        "non_worsening_hard_ar": {
+          "milp_status": 0,
+          "seconds": 0.004418292082846165,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 3,
+          "cost": 3,
+          "post_degree": "3/10",
+          "post_region": "AR",
+          "target_reached": true,
+          "bystander_changes": 2,
+          "bystander_worsenings": 0,
+          "bystander_improvements": 2,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 2,
+              "issue_id": "t3_east_jerusalem",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 3,
+          "y_sum": 0
+        },
+        "non_worsening_hard_nr": {
+          "milp_status": 0,
+          "seconds": 0.003447416005656123,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 2,
+          "cost": 2,
+          "post_degree": "3/5",
+          "post_region": "NR",
+          "target_reached": true,
+          "bystander_changes": 1,
+          "bystander_worsenings": 0,
+          "bystander_improvements": 1,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": 0
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 2,
+          "y_sum": 0
+        }
+      },
+      "Israel--Egypt": {
+        "d0": "9/10",
+        "ar_unit_k": 3,
+        "nr_unit_k": 2,
+        "ar_mag_cost": 6,
+        "nr_mag_cost": 3,
+        "locked_t1_t3_mod_only_status": "INFEASIBLE",
+        "locked_t1_t3_mod_only_cost": null,
+        "locked_t1_t3_with_del_rew_status": "INFEASIBLE",
+        "locked_t1_t3_with_del_rew_plan": [],
+        "hard_safe_ar": {
+          "milp_status": 2,
+          "seconds": 0.013889959082007408,
+          "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "INFEASIBLE"
+        },
+        "hard_safe_nr": {
+          "milp_status": 2,
+          "seconds": 0.005699250148609281,
+          "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+          "status": "INFEASIBLE"
+        },
+        "min_chg_ar": {
+          "milp_status": 0,
+          "seconds": 0.004027333110570908,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 2,
+          "cost": 5,
+          "post_degree": "3/10",
+          "post_region": "AR",
+          "target_reached": true,
+          "bystander_changes": 2,
+          "bystander_worsenings": 2,
+          "bystander_improvements": 0,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 1,
+              "agent_id": "Egypt",
+              "old_rating": 1,
+              "new_rating": 0
+            },
+            {
+              "issue_index": 1,
+              "issue_id": "t2_jordan_river_outpost",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": 0
+            },
+            {
+              "issue_index": 2,
+              "issue_id": "t3_east_jerusalem",
+              "agent_index": 1,
+              "agent_id": "Egypt",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 1,
+              "agent_id": "Egypt",
+              "old_rating": -1,
+              "new_rating": 0
+            },
+            {
+              "issue_index": 4,
+              "issue_id": "t5_palestinian_citizenship",
+              "agent_index": 1,
+              "agent_id": "Egypt",
+              "old_rating": -1,
+              "new_rating": 0
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 2,
+          "y_sum": 2
+        },
+        "non_worsening_hard_ar": {
+          "milp_status": 0,
+          "seconds": 0.020312834065407515,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 3,
+          "cost": 3,
+          "post_degree": "3/10",
+          "post_region": "AR",
+          "target_reached": true,
+          "bystander_changes": 2,
+          "bystander_worsenings": 0,
+          "bystander_improvements": 2,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 2,
+              "issue_id": "t3_east_jerusalem",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            },
+            {
+              "issue_index": 3,
+              "issue_id": "t4_golan_heights",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": -1
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 3,
+          "y_sum": 0
+        },
+        "non_worsening_hard_nr": {
+          "milp_status": 0,
+          "seconds": 0.004984042141586542,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "lower_bound": 2,
+          "cost": 2,
+          "post_degree": "3/5",
+          "post_region": "NR",
+          "target_reached": true,
+          "bystander_changes": 3,
+          "bystander_worsenings": 0,
+          "bystander_improvements": 3,
+          "actions": [
+            {
+              "issue_index": 0,
+              "issue_id": "t1_palestinian_state",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": -1,
+              "new_rating": 1
+            },
+            {
+              "issue_index": 1,
+              "issue_id": "t2_jordan_river_outpost",
+              "agent_index": 0,
+              "agent_id": "Israel",
+              "old_rating": 1,
+              "new_rating": 0
+            }
+          ],
+          "status": "OPTIMAL",
+          "objective": 2,
+          "y_sum": 0
+        }
+      }
+    }
+  },
+  "uci_mmin5": {
+    "m1_summary": {
+      "beta": "1/3",
+      "alpha": "5/6",
+      "counts": {
+        "AR": 33205,
+        "NR": 51212,
+        "CR": 9522,
+        "total": 93939
+      }
+    },
+    "m5_quantile_summary": {
+      "beta": "1/3",
+      "alpha": "9/11",
+      "counts": {
+        "AR": 32813,
+        "NR": 50925,
+        "CR": 9356,
+        "total": 93094
+      }
+    },
+    "m5_dtrs_summary": {
+      "beta": "1/3",
+      "alpha": "2/3",
+      "counts": {
+        "AR": 32813,
+        "NR": 32164,
+        "CR": 28117,
+        "total": 93094
+      }
+    },
+    "dropped_pairs_m_lt_5": 845,
+    "retained_pct": 99.1,
+    "all_cr_exact_stats": {
+      "quantile_m5": {
+        "beta": "1/3",
+        "alpha": "9/11",
+        "n_cr": 9356,
+        "ar_k": {
+          "n": 9356,
+          "min": 3.0,
+          "q1": 8.0,
+          "median": 8.0,
+          "q3": 9.0,
+          "max": 11.0,
+          "iqr": 1.0,
+          "mean": 8.1694
+        },
+        "nr_k": {
+          "n": 9356,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 2.0,
+          "max": 3.0,
+          "iqr": 1.0,
+          "mean": 1.4235
+        },
+        "ar_touch_share": {
+          "n": 9356,
+          "min": 0.5,
+          "q1": 0.5385,
+          "median": 0.5714,
+          "q3": 0.6154,
+          "max": 0.8,
+          "iqr": 0.0769,
+          "mean": 0.5825
+        },
+        "binary_only_nr_feasible": 9356,
+        "binary_only_nr_feasible_pct": 100.0
+      },
+      "dtrs_13_23_m5": {
+        "beta": "1/3",
+        "alpha": "2/3",
+        "n_cr": 28117,
+        "ar_k": {
+          "n": 28117,
+          "min": 2.0,
+          "q1": 6.0,
+          "median": 7.0,
+          "q3": 8.0,
+          "max": 11.0,
+          "iqr": 2.0,
+          "mean": 6.8801
+        },
+        "nr_k": {
+          "n": 28117,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 2.0,
+          "q3": 3.0,
+          "max": 6.0,
+          "iqr": 2.0,
+          "mean": 2.5099
+        },
+        "ar_touch_share": {
+          "n": 28117,
+          "min": 0.3333,
+          "q1": 0.4,
+          "median": 0.4667,
+          "q3": 0.5385,
+          "max": 0.8,
+          "iqr": 0.1385,
+          "mean": 0.4766
+        },
+        "binary_only_nr_feasible": 28117,
+        "binary_only_nr_feasible_pct": 100.0
+      }
+    }
+  },
+  "exact_uci_safe": {
+    "quantile": {
+      "beta": "11/32",
+      "alpha": "13/16",
+      "n_cr": 9493,
+      "rows": [
+        {
+          "kind": "top",
+          "a": "rep_0020",
+          "b": "rep_0087",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 316,
+            "h_dagger": 260,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 259,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 260,
+              "12": 259,
+              "13": 260,
+              "14": 262,
+              "15": 263,
+              "16": 265
+            },
+            "solve_seconds": 5.2833
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 69,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 64,
+            "cost_at_h_min": 14,
+            "pareto_by_k": {
+              "11": 69,
+              "12": 65,
+              "13": 65,
+              "14": 64,
+              "15": 66,
+              "16": 69
+            },
+            "solve_seconds": 5.4227
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0020",
+          "b": "rep_0087",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 4,
+          "symmetric": {
+            "local_violations": 203,
+            "h_dagger": 79,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 67,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 79,
+              "5": 75,
+              "6": 67,
+              "7": 73,
+              "8": 84,
+              "9": 107,
+              "10": 131,
+              "11": 140,
+              "12": 165,
+              "13": 175,
+              "14": 216,
+              "15": 242,
+              "16": 261
+            },
+            "solve_seconds": 5.471
+          },
+          "non_worsening": {
+            "local_violations": 99,
+            "h_dagger": 6,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "4": 6,
+              "5": 3,
+              "6": 2,
+              "7": 1,
+              "8": 2,
+              "9": 2,
+              "10": 4,
+              "11": 6,
+              "12": 10,
+              "13": 14,
+              "14": 20,
+              "15": 27,
+              "16": 36
+            },
+            "solve_seconds": 6.2436
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0026",
+          "b": "rep_0325",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 318,
+            "h_dagger": 277,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 277,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "11": 277,
+              "12": 277,
+              "13": 278,
+              "14": 280,
+              "15": 282,
+              "16": 284
+            },
+            "solve_seconds": 5.4491
+          },
+          "non_worsening": {
+            "local_violations": 188,
+            "h_dagger": 67,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 60,
+            "cost_at_h_min": 14,
+            "pareto_by_k": {
+              "11": 67,
+              "12": 63,
+              "13": 61,
+              "14": 60,
+              "15": 61,
+              "16": 64
+            },
+            "solve_seconds": 6.4504
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0026",
+          "b": "rep_0325",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 4,
+          "symmetric": {
+            "local_violations": 176,
+            "h_dagger": 86,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 79,
+            "cost_at_h_min": 5,
+            "pareto_by_k": {
+              "4": 86,
+              "5": 79,
+              "6": 80,
+              "7": 89,
+              "8": 100,
+              "9": 122,
+              "10": 129,
+              "11": 139,
+              "12": 176,
+              "13": 197,
+              "14": 235,
+              "15": 258,
+              "16": 274
+            },
+            "solve_seconds": 6.2359
+          },
+          "non_worsening": {
+            "local_violations": 69,
+            "h_dagger": 2,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": 6,
+            "h_min": 0,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 2,
+              "5": 1,
+              "6": 0,
+              "7": 0,
+              "8": 1,
+              "9": 1,
+              "10": 2,
+              "11": 3,
+              "12": 5,
+              "13": 7,
+              "14": 11,
+              "15": 18,
+              "16": 32
+            },
+            "solve_seconds": 5.7413
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0027",
+          "b": "rep_0039",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 313,
+            "h_dagger": 272,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 272,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "11": 272,
+              "12": 272,
+              "13": 274,
+              "14": 275,
+              "15": 277,
+              "16": 278
+            },
+            "solve_seconds": 5.6285
+          },
+          "non_worsening": {
+            "local_violations": 185,
+            "h_dagger": 73,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 64,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 73,
+              "12": 67,
+              "13": 64,
+              "14": 65,
+              "15": 67,
+              "16": 70
+            },
+            "solve_seconds": 5.0691
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0027",
+          "b": "rep_0039",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 4,
+          "symmetric": {
+            "local_violations": 198,
+            "h_dagger": 69,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 60,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 69,
+              "5": 69,
+              "6": 60,
+              "7": 72,
+              "8": 84,
+              "9": 114,
+              "10": 141,
+              "11": 148,
+              "12": 180,
+              "13": 188,
+              "14": 234,
+              "15": 257,
+              "16": 277
+            },
+            "solve_seconds": 6.3323
+          },
+          "non_worsening": {
+            "local_violations": 87,
+            "h_dagger": 6,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 6,
+              "5": 3,
+              "6": 1,
+              "7": 1,
+              "8": 2,
+              "9": 2,
+              "10": 3,
+              "11": 5,
+              "12": 9,
+              "13": 12,
+              "14": 15,
+              "15": 22,
+              "16": 34
+            },
+            "solve_seconds": 6.3849
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0028",
+          "b": "rep_0136",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 316,
+            "h_dagger": 260,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 259,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 260,
+              "12": 259,
+              "13": 260,
+              "14": 262,
+              "15": 263,
+              "16": 265
+            },
+            "solve_seconds": 7.0297
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 69,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 64,
+            "cost_at_h_min": 14,
+            "pareto_by_k": {
+              "11": 69,
+              "12": 65,
+              "13": 65,
+              "14": 64,
+              "15": 66,
+              "16": 69
+            },
+            "solve_seconds": 5.9413
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0028",
+          "b": "rep_0136",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 4,
+          "symmetric": {
+            "local_violations": 203,
+            "h_dagger": 79,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 67,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 79,
+              "5": 75,
+              "6": 67,
+              "7": 73,
+              "8": 84,
+              "9": 107,
+              "10": 131,
+              "11": 140,
+              "12": 165,
+              "13": 175,
+              "14": 216,
+              "15": 242,
+              "16": 261
+            },
+            "solve_seconds": 6.8684
+          },
+          "non_worsening": {
+            "local_violations": 99,
+            "h_dagger": 6,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "4": 6,
+              "5": 3,
+              "6": 2,
+              "7": 1,
+              "8": 2,
+              "9": 2,
+              "10": 4,
+              "11": 6,
+              "12": 10,
+              "13": 14,
+              "14": 20,
+              "15": 27,
+              "16": 36
+            },
+            "solve_seconds": 7.2361
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0030",
+          "b": "rep_0280",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 316,
+            "h_dagger": 260,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 259,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 260,
+              "12": 259,
+              "13": 260,
+              "14": 262,
+              "15": 263,
+              "16": 265
+            },
+            "solve_seconds": 7.3182
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 69,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 64,
+            "cost_at_h_min": 14,
+            "pareto_by_k": {
+              "11": 69,
+              "12": 65,
+              "13": 65,
+              "14": 64,
+              "15": 66,
+              "16": 69
+            },
+            "solve_seconds": 6.4185
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0030",
+          "b": "rep_0280",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 4,
+          "symmetric": {
+            "local_violations": 203,
+            "h_dagger": 79,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 67,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "4": 79,
+              "5": 75,
+              "6": 67,
+              "7": 73,
+              "8": 84,
+              "9": 107,
+              "10": 131,
+              "11": 140,
+              "12": 165,
+              "13": 175,
+              "14": 216,
+              "15": 242,
+              "16": 261
+            },
+            "solve_seconds": 5.6022
+          },
+          "non_worsening": {
+            "local_violations": 99,
+            "h_dagger": 6,
+            "h_dagger_cost": 4,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "4": 6,
+              "5": 3,
+              "6": 2,
+              "7": 1,
+              "8": 2,
+              "9": 2,
+              "10": 4,
+              "11": 6,
+              "12": 10,
+              "13": 14,
+              "14": 20,
+              "15": 27,
+              "16": 36
+            },
+            "solve_seconds": 6.1024
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0009",
+          "b": "rep_0092",
+          "target": "AR",
+          "D0": "15/16",
+          "c_loc": 10,
+          "symmetric": {
+            "local_violations": 331,
+            "h_dagger": 250,
+            "h_dagger_cost": 10,
+            "hard_safe_cost": null,
+            "h_min": 249,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "10": 250,
+              "11": 249,
+              "12": 250,
+              "13": 250,
+              "14": 250,
+              "15": 252,
+              "16": 253
+            },
+            "solve_seconds": 3.7305
+          },
+          "non_worsening": {
+            "local_violations": 176,
+            "h_dagger": 80,
+            "h_dagger_cost": 10,
+            "hard_safe_cost": null,
+            "h_min": 70,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "10": 80,
+              "11": 73,
+              "12": 70,
+              "13": 70,
+              "14": 72,
+              "15": 77,
+              "16": 97
+            },
+            "solve_seconds": 2.7079
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0009",
+          "b": "rep_0092",
+          "target": "NR",
+          "D0": "15/16",
+          "c_loc": 3,
+          "symmetric": {
+            "local_violations": 137,
+            "h_dagger": 62,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 60,
+            "cost_at_h_min": 4,
+            "pareto_by_k": {
+              "3": 62,
+              "4": 60,
+              "5": 64,
+              "6": 68,
+              "7": 82,
+              "8": 90,
+              "9": 94,
+              "10": 107,
+              "11": 114,
+              "12": 143,
+              "13": 154,
+              "14": 192,
+              "15": 215,
+              "16": 253
+            },
+            "solve_seconds": 2.5518
+          },
+          "non_worsening": {
+            "local_violations": 62,
+            "h_dagger": 6,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 2,
+            "cost_at_h_min": 4,
+            "pareto_by_k": {
+              "3": 6,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 4,
+              "8": 5,
+              "9": 6,
+              "10": 8,
+              "11": 9,
+              "12": 12,
+              "13": 14,
+              "14": 19,
+              "15": 26,
+              "16": 46
+            },
+            "solve_seconds": 2.5449
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0111",
+          "b": "rep_0120",
+          "target": "AR",
+          "D0": "13/16",
+          "c_loc": 8,
+          "symmetric": {
+            "local_violations": 303,
+            "h_dagger": 240,
+            "h_dagger_cost": 8,
+            "hard_safe_cost": null,
+            "h_min": 238,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "8": 240,
+              "9": 238,
+              "10": 242,
+              "11": 248,
+              "12": 249,
+              "13": 253,
+              "14": 254,
+              "15": 255,
+              "16": 257
+            },
+            "solve_seconds": 2.3538
+          },
+          "non_worsening": {
+            "local_violations": 193,
+            "h_dagger": 66,
+            "h_dagger_cost": 8,
+            "hard_safe_cost": null,
+            "h_min": 60,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "8": 66,
+              "9": 63,
+              "10": 60,
+              "11": 61,
+              "12": 64,
+              "13": 67,
+              "14": 72,
+              "15": 81,
+              "16": 102
+            },
+            "solve_seconds": 2.6872
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0111",
+          "b": "rep_0120",
+          "target": "NR",
+          "D0": "13/16",
+          "c_loc": 1,
+          "symmetric": {
+            "local_violations": 60,
+            "h_dagger": 33,
+            "h_dagger_cost": 1,
+            "hard_safe_cost": null,
+            "h_min": 32,
+            "cost_at_h_min": 2,
+            "pareto_by_k": {
+              "1": 33,
+              "2": 32,
+              "3": 43,
+              "4": 41,
+              "5": 57,
+              "6": 53,
+              "7": 71,
+              "8": 79,
+              "9": 83,
+              "10": 96,
+              "11": 102,
+              "12": 147,
+              "13": 162,
+              "14": 174,
+              "15": 192,
+              "16": 215
+            },
+            "solve_seconds": 2.6696
+          },
+          "non_worsening": {
+            "local_violations": 39,
+            "h_dagger": 1,
+            "h_dagger_cost": 1,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 1,
+            "pareto_by_k": {
+              "1": 1,
+              "2": 1,
+              "3": 1,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 2,
+              "8": 2,
+              "9": 3,
+              "10": 3,
+              "11": 5,
+              "12": 7,
+              "13": 11,
+              "14": 13,
+              "15": 21,
+              "16": 34
+            },
+            "solve_seconds": 2.509
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0026",
+          "b": "rep_0120",
+          "target": "AR",
+          "D0": "7/8",
+          "c_loc": 9,
+          "symmetric": {
+            "local_violations": 315,
+            "h_dagger": 265,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 264,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "9": 265,
+              "10": 264,
+              "11": 266,
+              "12": 269,
+              "13": 270,
+              "14": 272,
+              "15": 274,
+              "16": 277
+            },
+            "solve_seconds": 2.3157
+          },
+          "non_worsening": {
+            "local_violations": 188,
+            "h_dagger": 71,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 63,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "9": 71,
+              "10": 66,
+              "11": 63,
+              "12": 64,
+              "13": 67,
+              "14": 72,
+              "15": 79,
+              "16": 99
+            },
+            "solve_seconds": 2.2119
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0026",
+          "b": "rep_0120",
+          "target": "NR",
+          "D0": "7/8",
+          "c_loc": 2,
+          "symmetric": {
+            "local_violations": 79,
+            "h_dagger": 58,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 58,
+            "cost_at_h_min": 2,
+            "pareto_by_k": {
+              "2": 58,
+              "3": 58,
+              "4": 69,
+              "5": 75,
+              "6": 84,
+              "7": 100,
+              "8": 111,
+              "9": 119,
+              "10": 129,
+              "11": 139,
+              "12": 163,
+              "13": 180,
+              "14": 206,
+              "15": 233,
+              "16": 260
+            },
+            "solve_seconds": 2.258
+          },
+          "non_worsening": {
+            "local_violations": 27,
+            "h_dagger": 4,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 1,
+            "cost_at_h_min": 4,
+            "pareto_by_k": {
+              "2": 4,
+              "3": 2,
+              "4": 1,
+              "5": 1,
+              "6": 1,
+              "7": 1,
+              "8": 2,
+              "9": 3,
+              "10": 3,
+              "11": 5,
+              "12": 7,
+              "13": 10,
+              "14": 13,
+              "15": 20,
+              "16": 35
+            },
+            "solve_seconds": 2.3492
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0034",
+          "b": "rep_0245",
+          "target": "AR",
+          "D0": "13/16",
+          "c_loc": 8,
+          "symmetric": {
+            "local_violations": 286,
+            "h_dagger": 228,
+            "h_dagger_cost": 8,
+            "hard_safe_cost": null,
+            "h_min": 226,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "8": 228,
+              "9": 228,
+              "10": 226,
+              "11": 228,
+              "12": 230,
+              "13": 230,
+              "14": 233,
+              "15": 236,
+              "16": 241
+            },
+            "solve_seconds": 2.3148
+          },
+          "non_worsening": {
+            "local_violations": 173,
+            "h_dagger": 78,
+            "h_dagger_cost": 8,
+            "hard_safe_cost": null,
+            "h_min": 68,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "8": 78,
+              "9": 76,
+              "10": 74,
+              "11": 70,
+              "12": 68,
+              "13": 72,
+              "14": 76,
+              "15": 89,
+              "16": 110
+            },
+            "solve_seconds": 2.7196
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0034",
+          "b": "rep_0245",
+          "target": "NR",
+          "D0": "13/16",
+          "c_loc": 1,
+          "symmetric": {
+            "local_violations": 69,
+            "h_dagger": 34,
+            "h_dagger_cost": 1,
+            "hard_safe_cost": null,
+            "h_min": 30,
+            "cost_at_h_min": 2,
+            "pareto_by_k": {
+              "1": 34,
+              "2": 30,
+              "3": 41,
+              "4": 38,
+              "5": 48,
+              "6": 53,
+              "7": 63,
+              "8": 72,
+              "9": 79,
+              "10": 88,
+              "11": 99,
+              "12": 107,
+              "13": 122,
+              "14": 132,
+              "15": 161,
+              "16": 187
+            },
+            "solve_seconds": 2.6045
+          },
+          "non_worsening": {
+            "local_violations": 23,
+            "h_dagger": 3,
+            "h_dagger_cost": 1,
+            "hard_safe_cost": null,
+            "h_min": 2,
+            "cost_at_h_min": 2,
+            "pareto_by_k": {
+              "1": 3,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3,
+              "7": 3,
+              "8": 2,
+              "9": 5,
+              "10": 5,
+              "11": 7,
+              "12": 10,
+              "13": 12,
+              "14": 15,
+              "15": 19,
+              "16": 27
+            },
+            "solve_seconds": 2.2912
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0056",
+          "b": "rep_0318",
+          "target": "AR",
+          "D0": "7/8",
+          "c_loc": 9,
+          "symmetric": {
+            "local_violations": 314,
+            "h_dagger": 225,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 225,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "9": 225,
+              "10": 225,
+              "11": 227,
+              "12": 227,
+              "13": 228,
+              "14": 229,
+              "15": 230,
+              "16": 231
+            },
+            "solve_seconds": 2.1932
+          },
+          "non_worsening": {
+            "local_violations": 161,
+            "h_dagger": 74,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 64,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "9": 74,
+              "10": 71,
+              "11": 68,
+              "12": 65,
+              "13": 64,
+              "14": 64,
+              "15": 67,
+              "16": 73
+            },
+            "solve_seconds": 2.5471
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0056",
+          "b": "rep_0318",
+          "target": "NR",
+          "D0": "7/8",
+          "c_loc": 2,
+          "symmetric": {
+            "local_violations": 65,
+            "h_dagger": 48,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 39,
+            "cost_at_h_min": 3,
+            "pareto_by_k": {
+              "2": 48,
+              "3": 39,
+              "4": 41,
+              "5": 48,
+              "6": 50,
+              "7": 57,
+              "8": 69,
+              "9": 77,
+              "10": 90,
+              "11": 101,
+              "12": 106,
+              "13": 133,
+              "14": 145,
+              "15": 178,
+              "16": 210
+            },
+            "solve_seconds": 2.3589
+          },
+          "non_worsening": {
+            "local_violations": 9,
+            "h_dagger": 2,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": 3,
+            "h_min": 0,
+            "cost_at_h_min": 3,
+            "pareto_by_k": {
+              "2": 2,
+              "3": 0,
+              "4": 1,
+              "5": 0,
+              "6": 1,
+              "7": 1,
+              "8": 1,
+              "9": 2,
+              "10": 3,
+              "11": 3,
+              "12": 4,
+              "13": 6,
+              "14": 10,
+              "15": 15,
+              "16": 25
+            },
+            "solve_seconds": 2.3622
+          }
+        }
+      ]
+    },
+    "dtrs_13_23": {
+      "beta": "1/3",
+      "alpha": "2/3",
+      "n_cr": 23852,
+      "rows": [
+        {
+          "kind": "top",
+          "a": "rep_0020",
+          "b": "rep_0087",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 344,
+            "h_dagger": 329,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 328,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 329,
+              "12": 328,
+              "13": 328,
+              "14": 328,
+              "15": 328,
+              "16": 328
+            },
+            "solve_seconds": 2.703
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 123,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 119,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 123,
+              "12": 120,
+              "13": 119,
+              "14": 120,
+              "15": 123,
+              "16": 129
+            },
+            "solve_seconds": 2.9682
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0020",
+          "b": "rep_0087",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 6,
+          "symmetric": {
+            "local_violations": 280,
+            "h_dagger": 98,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 89,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "6": 98,
+              "7": 89,
+              "8": 90,
+              "9": 91,
+              "10": 99,
+              "11": 111,
+              "12": 127,
+              "13": 167,
+              "14": 195,
+              "15": 244,
+              "16": 304
+            },
+            "solve_seconds": 2.7026
+          },
+          "non_worsening": {
+            "local_violations": 140,
+            "h_dagger": 18,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 11,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "6": 18,
+              "7": 15,
+              "8": 13,
+              "9": 11,
+              "10": 12,
+              "11": 15,
+              "12": 20,
+              "13": 27,
+              "14": 36,
+              "15": 49,
+              "16": 71
+            },
+            "solve_seconds": 2.4536
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0026",
+          "b": "rep_0325",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 353,
+            "h_dagger": 335,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 332,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 335,
+              "12": 332,
+              "13": 332,
+              "14": 332,
+              "15": 332,
+              "16": 332
+            },
+            "solve_seconds": 2.3017
+          },
+          "non_worsening": {
+            "local_violations": 195,
+            "h_dagger": 115,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 107,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 115,
+              "12": 109,
+              "13": 107,
+              "14": 113,
+              "15": 122,
+              "16": 126
+            },
+            "solve_seconds": 2.6635
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0026",
+          "b": "rep_0325",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 6,
+          "symmetric": {
+            "local_violations": 265,
+            "h_dagger": 99,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 84,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "6": 99,
+              "7": 92,
+              "8": 87,
+              "9": 84,
+              "10": 92,
+              "11": 103,
+              "12": 121,
+              "13": 169,
+              "14": 204,
+              "15": 265,
+              "16": 313
+            },
+            "solve_seconds": 3.1281
+          },
+          "non_worsening": {
+            "local_violations": 155,
+            "h_dagger": 17,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 8,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "6": 17,
+              "7": 15,
+              "8": 11,
+              "9": 9,
+              "10": 8,
+              "11": 10,
+              "12": 16,
+              "13": 20,
+              "14": 28,
+              "15": 48,
+              "16": 71
+            },
+            "solve_seconds": 2.2069
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0027",
+          "b": "rep_0039",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 351,
+            "h_dagger": 332,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 331,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 332,
+              "12": 331,
+              "13": 331,
+              "14": 331,
+              "15": 331,
+              "16": 331
+            },
+            "solve_seconds": 2.3021
+          },
+          "non_worsening": {
+            "local_violations": 190,
+            "h_dagger": 119,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 110,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 119,
+              "12": 111,
+              "13": 110,
+              "14": 112,
+              "15": 122,
+              "16": 129
+            },
+            "solve_seconds": 2.2116
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0027",
+          "b": "rep_0039",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 6,
+          "symmetric": {
+            "local_violations": 261,
+            "h_dagger": 91,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 83,
+            "cost_at_h_min": 8,
+            "pareto_by_k": {
+              "6": 91,
+              "7": 87,
+              "8": 83,
+              "9": 92,
+              "10": 96,
+              "11": 110,
+              "12": 122,
+              "13": 163,
+              "14": 190,
+              "15": 248,
+              "16": 294
+            },
+            "solve_seconds": 2.2899
+          },
+          "non_worsening": {
+            "local_violations": 128,
+            "h_dagger": 21,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 10,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "6": 21,
+              "7": 13,
+              "8": 12,
+              "9": 11,
+              "10": 10,
+              "11": 12,
+              "12": 16,
+              "13": 23,
+              "14": 29,
+              "15": 44,
+              "16": 64
+            },
+            "solve_seconds": 2.4289
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0028",
+          "b": "rep_0136",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 344,
+            "h_dagger": 329,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 328,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 329,
+              "12": 328,
+              "13": 328,
+              "14": 328,
+              "15": 328,
+              "16": 328
+            },
+            "solve_seconds": 2.2444
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 123,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 119,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 123,
+              "12": 120,
+              "13": 119,
+              "14": 120,
+              "15": 123,
+              "16": 129
+            },
+            "solve_seconds": 2.2629
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0028",
+          "b": "rep_0136",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 6,
+          "symmetric": {
+            "local_violations": 280,
+            "h_dagger": 98,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 89,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "6": 98,
+              "7": 89,
+              "8": 90,
+              "9": 91,
+              "10": 99,
+              "11": 111,
+              "12": 127,
+              "13": 167,
+              "14": 195,
+              "15": 244,
+              "16": 304
+            },
+            "solve_seconds": 2.6552
+          },
+          "non_worsening": {
+            "local_violations": 140,
+            "h_dagger": 18,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 11,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "6": 18,
+              "7": 15,
+              "8": 13,
+              "9": 11,
+              "10": 12,
+              "11": 15,
+              "12": 20,
+              "13": 27,
+              "14": 36,
+              "15": 49,
+              "16": 71
+            },
+            "solve_seconds": 2.2434
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0030",
+          "b": "rep_0280",
+          "target": "AR",
+          "D0": "1",
+          "c_loc": 11,
+          "symmetric": {
+            "local_violations": 344,
+            "h_dagger": 329,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 328,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "11": 329,
+              "12": 328,
+              "13": 328,
+              "14": 328,
+              "15": 328,
+              "16": 328
+            },
+            "solve_seconds": 2.4179
+          },
+          "non_worsening": {
+            "local_violations": 187,
+            "h_dagger": 123,
+            "h_dagger_cost": 11,
+            "hard_safe_cost": null,
+            "h_min": 119,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "11": 123,
+              "12": 120,
+              "13": 119,
+              "14": 120,
+              "15": 123,
+              "16": 129
+            },
+            "solve_seconds": 2.4249
+          }
+        },
+        {
+          "kind": "top",
+          "a": "rep_0030",
+          "b": "rep_0280",
+          "target": "NR",
+          "D0": "1",
+          "c_loc": 6,
+          "symmetric": {
+            "local_violations": 280,
+            "h_dagger": 98,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 89,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "6": 98,
+              "7": 89,
+              "8": 90,
+              "9": 91,
+              "10": 99,
+              "11": 111,
+              "12": 127,
+              "13": 167,
+              "14": 195,
+              "15": 244,
+              "16": 304
+            },
+            "solve_seconds": 2.1949
+          },
+          "non_worsening": {
+            "local_violations": 140,
+            "h_dagger": 18,
+            "h_dagger_cost": 6,
+            "hard_safe_cost": null,
+            "h_min": 11,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "6": 18,
+              "7": 15,
+              "8": 13,
+              "9": 11,
+              "10": 12,
+              "11": 15,
+              "12": 20,
+              "13": 27,
+              "14": 36,
+              "15": 49,
+              "16": 71
+            },
+            "solve_seconds": 2.2369
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0051",
+          "b": "rep_0159",
+          "target": "AR",
+          "D0": "15/16",
+          "c_loc": 10,
+          "symmetric": {
+            "local_violations": 338,
+            "h_dagger": 330,
+            "h_dagger_cost": 10,
+            "hard_safe_cost": null,
+            "h_min": 327,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "10": 330,
+              "11": 328,
+              "12": 327,
+              "13": 328,
+              "14": 328,
+              "15": 328,
+              "16": 328
+            },
+            "solve_seconds": 2.2995
+          },
+          "non_worsening": {
+            "local_violations": 184,
+            "h_dagger": 127,
+            "h_dagger_cost": 10,
+            "hard_safe_cost": null,
+            "h_min": 118,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "10": 127,
+              "11": 119,
+              "12": 118,
+              "13": 119,
+              "14": 122,
+              "15": 128,
+              "16": 144
+            },
+            "solve_seconds": 2.3575
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0051",
+          "b": "rep_0159",
+          "target": "NR",
+          "D0": "15/16",
+          "c_loc": 5,
+          "symmetric": {
+            "local_violations": 261,
+            "h_dagger": 80,
+            "h_dagger_cost": 5,
+            "hard_safe_cost": null,
+            "h_min": 76,
+            "cost_at_h_min": 7,
+            "pareto_by_k": {
+              "5": 80,
+              "6": 79,
+              "7": 76,
+              "8": 81,
+              "9": 91,
+              "10": 95,
+              "11": 105,
+              "12": 117,
+              "13": 155,
+              "14": 186,
+              "15": 233,
+              "16": 291
+            },
+            "solve_seconds": 2.3036
+          },
+          "non_worsening": {
+            "local_violations": 149,
+            "h_dagger": 14,
+            "h_dagger_cost": 5,
+            "hard_safe_cost": null,
+            "h_min": 9,
+            "cost_at_h_min": 8,
+            "pareto_by_k": {
+              "5": 14,
+              "6": 13,
+              "7": 10,
+              "8": 9,
+              "9": 10,
+              "10": 12,
+              "11": 14,
+              "12": 18,
+              "13": 27,
+              "14": 35,
+              "15": 45,
+              "16": 71
+            },
+            "solve_seconds": 2.3122
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0199",
+          "b": "rep_0232",
+          "target": "AR",
+          "D0": "3/4",
+          "c_loc": 7,
+          "symmetric": {
+            "local_violations": 336,
+            "h_dagger": 290,
+            "h_dagger_cost": 7,
+            "hard_safe_cost": null,
+            "h_min": 276,
+            "cost_at_h_min": 9,
+            "pareto_by_k": {
+              "7": 290,
+              "8": 278,
+              "9": 276,
+              "10": 280,
+              "11": 282,
+              "12": 284,
+              "13": 286,
+              "14": 288,
+              "15": 288,
+              "16": 288
+            },
+            "solve_seconds": 2.2093
+          },
+          "non_worsening": {
+            "local_violations": 184,
+            "h_dagger": 142,
+            "h_dagger_cost": 7,
+            "hard_safe_cost": null,
+            "h_min": 107,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "7": 142,
+              "8": 117,
+              "9": 113,
+              "10": 111,
+              "11": 109,
+              "12": 107,
+              "13": 109,
+              "14": 111,
+              "15": 120,
+              "16": 140
+            },
+            "solve_seconds": 2.2797
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0199",
+          "b": "rep_0232",
+          "target": "NR",
+          "D0": "3/4",
+          "c_loc": 2,
+          "symmetric": {
+            "local_violations": 157,
+            "h_dagger": 47,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 37,
+            "cost_at_h_min": 4,
+            "pareto_by_k": {
+              "2": 47,
+              "3": 39,
+              "4": 37,
+              "5": 42,
+              "6": 40,
+              "7": 49,
+              "8": 56,
+              "9": 62,
+              "10": 66,
+              "11": 75,
+              "12": 85,
+              "13": 94,
+              "14": 111,
+              "15": 134,
+              "16": 168
+            },
+            "solve_seconds": 2.4478
+          },
+          "non_worsening": {
+            "local_violations": 72,
+            "h_dagger": 21,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 6,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "2": 21,
+              "3": 12,
+              "4": 7,
+              "5": 7,
+              "6": 6,
+              "7": 7,
+              "8": 8,
+              "9": 8,
+              "10": 11,
+              "11": 12,
+              "12": 13,
+              "13": 14,
+              "14": 16,
+              "15": 26,
+              "16": 37
+            },
+            "solve_seconds": 2.5372
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0002",
+          "b": "rep_0313",
+          "target": "AR",
+          "D0": "27/32",
+          "c_loc": 9,
+          "symmetric": {
+            "local_violations": 340,
+            "h_dagger": 328,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 326,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "9": 328,
+              "10": 326,
+              "11": 326,
+              "12": 328,
+              "13": 328,
+              "14": 329,
+              "15": 329,
+              "16": 329
+            },
+            "solve_seconds": 2.3563
+          },
+          "non_worsening": {
+            "local_violations": 164,
+            "h_dagger": 125,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 118,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "9": 125,
+              "10": 119,
+              "11": 118,
+              "12": 119,
+              "13": 125,
+              "14": 130,
+              "15": 143,
+              "16": 161
+            },
+            "solve_seconds": 2.3151
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0002",
+          "b": "rep_0313",
+          "target": "NR",
+          "D0": "27/32",
+          "c_loc": 3,
+          "symmetric": {
+            "local_violations": 190,
+            "h_dagger": 91,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 67,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "3": 91,
+              "4": 70,
+              "5": 72,
+              "6": 67,
+              "7": 75,
+              "8": 80,
+              "9": 92,
+              "10": 93,
+              "11": 112,
+              "12": 129,
+              "13": 153,
+              "14": 195,
+              "15": 235,
+              "16": 294
+            },
+            "solve_seconds": 2.3062
+          },
+          "non_worsening": {
+            "local_violations": 88,
+            "h_dagger": 21,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 10,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "3": 21,
+              "4": 17,
+              "5": 12,
+              "6": 10,
+              "7": 10,
+              "8": 11,
+              "9": 13,
+              "10": 13,
+              "11": 15,
+              "12": 22,
+              "13": 29,
+              "14": 38,
+              "15": 55,
+              "16": 76
+            },
+            "solve_seconds": 2.1169
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0016",
+          "b": "rep_0181",
+          "target": "AR",
+          "D0": "3/4",
+          "c_loc": 7,
+          "symmetric": {
+            "local_violations": 360,
+            "h_dagger": 326,
+            "h_dagger_cost": 7,
+            "hard_safe_cost": null,
+            "h_min": 309,
+            "cost_at_h_min": 11,
+            "pareto_by_k": {
+              "7": 326,
+              "8": 311,
+              "9": 310,
+              "10": 310,
+              "11": 309,
+              "12": 310,
+              "13": 311,
+              "14": 312,
+              "15": 312,
+              "16": 312
+            },
+            "solve_seconds": 2.5006
+          },
+          "non_worsening": {
+            "local_violations": 156,
+            "h_dagger": 153,
+            "h_dagger_cost": 7,
+            "hard_safe_cost": null,
+            "h_min": 103,
+            "cost_at_h_min": 12,
+            "pareto_by_k": {
+              "7": 153,
+              "8": 150,
+              "9": 118,
+              "10": 110,
+              "11": 105,
+              "12": 103,
+              "13": 105,
+              "14": 109,
+              "15": 114,
+              "16": 124
+            },
+            "solve_seconds": 2.4748
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0016",
+          "b": "rep_0181",
+          "target": "NR",
+          "D0": "3/4",
+          "c_loc": 2,
+          "symmetric": {
+            "local_violations": 107,
+            "h_dagger": 60,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 27,
+            "cost_at_h_min": 3,
+            "pareto_by_k": {
+              "2": 60,
+              "3": 27,
+              "4": 27,
+              "5": 34,
+              "6": 40,
+              "7": 44,
+              "8": 42,
+              "9": 61,
+              "10": 62,
+              "11": 76,
+              "12": 81,
+              "13": 104,
+              "14": 112,
+              "15": 151,
+              "16": 176
+            },
+            "solve_seconds": 2.2941
+          },
+          "non_worsening": {
+            "local_violations": 36,
+            "h_dagger": 12,
+            "h_dagger_cost": 2,
+            "hard_safe_cost": null,
+            "h_min": 4,
+            "cost_at_h_min": 4,
+            "pareto_by_k": {
+              "2": 12,
+              "3": 7,
+              "4": 4,
+              "5": 4,
+              "6": 4,
+              "7": 6,
+              "8": 5,
+              "9": 8,
+              "10": 8,
+              "11": 15,
+              "12": 16,
+              "13": 22,
+              "14": 25,
+              "15": 34,
+              "16": 50
+            },
+            "solve_seconds": 2.5479
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0090",
+          "b": "rep_0250",
+          "target": "AR",
+          "D0": "27/32",
+          "c_loc": 9,
+          "symmetric": {
+            "local_violations": 327,
+            "h_dagger": 312,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 310,
+            "cost_at_h_min": 10,
+            "pareto_by_k": {
+              "9": 312,
+              "10": 310,
+              "11": 310,
+              "12": 310,
+              "13": 310,
+              "14": 311,
+              "15": 311,
+              "16": 311
+            },
+            "solve_seconds": 2.3837
+          },
+          "non_worsening": {
+            "local_violations": 161,
+            "h_dagger": 132,
+            "h_dagger_cost": 9,
+            "hard_safe_cost": null,
+            "h_min": 120,
+            "cost_at_h_min": 13,
+            "pareto_by_k": {
+              "9": 132,
+              "10": 125,
+              "11": 122,
+              "12": 121,
+              "13": 120,
+              "14": 122,
+              "15": 127,
+              "16": 133
+            },
+            "solve_seconds": 2.3903
+          }
+        },
+        {
+          "kind": "random",
+          "a": "rep_0090",
+          "b": "rep_0250",
+          "target": "NR",
+          "D0": "27/32",
+          "c_loc": 3,
+          "symmetric": {
+            "local_violations": 193,
+            "h_dagger": 91,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 56,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "3": 91,
+              "4": 70,
+              "5": 63,
+              "6": 56,
+              "7": 66,
+              "8": 63,
+              "9": 75,
+              "10": 71,
+              "11": 88,
+              "12": 90,
+              "13": 105,
+              "14": 119,
+              "15": 143,
+              "16": 182
+            },
+            "solve_seconds": 2.4019
+          },
+          "non_worsening": {
+            "local_violations": 91,
+            "h_dagger": 30,
+            "h_dagger_cost": 3,
+            "hard_safe_cost": null,
+            "h_min": 11,
+            "cost_at_h_min": 6,
+            "pareto_by_k": {
+              "3": 30,
+              "4": 17,
+              "5": 15,
+              "6": 11,
+              "7": 13,
+              "8": 11,
+              "9": 12,
+              "10": 13,
+              "11": 17,
+              "12": 19,
+              "13": 26,
+              "14": 31,
+              "15": 38,
+              "16": 49
+            },
+            "solve_seconds": 2.716
+          }
+        }
+      ]
+    }
+  },
+  "directional_safe_unga": {
+    "unga_quantile_non_worsening": [
+      {
+        "kind": "top",
+        "a": "NIC",
+        "b": "USA",
+        "target": "AR",
+        "c_loc": 445,
+        "local_worsenings": 148,
+        "local_improvements": 2,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "top",
+        "a": "NIC",
+        "b": "USA",
+        "target": "NR",
+        "c_loc": 301,
+        "local_worsenings": 146,
+        "local_improvements": 1,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 2,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "TIME_LIMIT_FEASIBLE",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "top",
+        "a": "IRN",
+        "b": "ISR",
+        "target": "AR",
+        "c_loc": 393,
+        "local_worsenings": 150,
+        "local_improvements": 5,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 4,
+        "h_dagger_nw_lb": 4,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": null,
+        "h_min_nw_lb": null,
+        "h_min_nw_status": "TIME_LIMIT"
+      },
+      {
+        "kind": "top",
+        "a": "IRN",
+        "b": "ISR",
+        "target": "NR",
+        "c_loc": 249,
+        "local_worsenings": 149,
+        "local_improvements": 1,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": null,
+        "h_min_nw_lb": null,
+        "h_min_nw_status": "TIME_LIMIT"
+      },
+      {
+        "kind": "top",
+        "a": "FSM",
+        "b": "SYR",
+        "target": "AR",
+        "c_loc": 337,
+        "local_worsenings": 29,
+        "local_improvements": 107,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": null,
+        "h_min_nw_lb": null,
+        "h_min_nw_status": "TIME_LIMIT"
+      },
+      {
+        "kind": "top",
+        "a": "FSM",
+        "b": "SYR",
+        "target": "NR",
+        "c_loc": 122,
+        "local_worsenings": 1,
+        "local_improvements": 102,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 148,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "top",
+        "a": "NRU",
+        "b": "RUS",
+        "target": "AR",
+        "c_loc": 326,
+        "local_worsenings": 29,
+        "local_improvements": 66,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 326,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "top",
+        "a": "NRU",
+        "b": "RUS",
+        "target": "NR",
+        "c_loc": 88,
+        "local_worsenings": 8,
+        "local_improvements": 15,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 88,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "top",
+        "a": "CAN",
+        "b": "PRK",
+        "target": "AR",
+        "c_loc": 233,
+        "local_worsenings": 35,
+        "local_improvements": 85,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 11,
+        "h_dagger_nw_lb": 3,
+        "h_dagger_nw_status": "TIME_LIMIT_FEASIBLE",
+        "h_min_nw": 7,
+        "h_min_nw_lb": 5,
+        "h_min_nw_status": "TIME_LIMIT_FEASIBLE"
+      },
+      {
+        "kind": "top",
+        "a": "CAN",
+        "b": "PRK",
+        "target": "NR",
+        "c_loc": 80,
+        "local_worsenings": 31,
+        "local_improvements": 63,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 80,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "JOR",
+        "b": "USA",
+        "target": "AR",
+        "c_loc": 401,
+        "local_worsenings": 185,
+        "local_improvements": 1,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "JOR",
+        "b": "USA",
+        "target": "NR",
+        "c_loc": 257,
+        "local_worsenings": 178,
+        "local_improvements": 0,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "AUS",
+        "b": "BDI",
+        "target": "AR",
+        "c_loc": 174,
+        "local_worsenings": 44,
+        "local_improvements": 48,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 44,
+        "h_dagger_nw_lb": 25,
+        "h_dagger_nw_status": "TIME_LIMIT_FEASIBLE",
+        "h_min_nw": null,
+        "h_min_nw_lb": null,
+        "h_min_nw_status": "TIME_LIMIT"
+      },
+      {
+        "kind": "random",
+        "a": "AUS",
+        "b": "BDI",
+        "target": "NR",
+        "c_loc": 21,
+        "local_worsenings": 16,
+        "local_improvements": 19,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 21,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "HTI",
+        "b": "ISR",
+        "target": "AR",
+        "c_loc": 339,
+        "local_worsenings": 167,
+        "local_improvements": 2,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 2,
+        "h_dagger_nw_lb": 2,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "HTI",
+        "b": "ISR",
+        "target": "NR",
+        "c_loc": 164,
+        "local_worsenings": 117,
+        "local_improvements": 1,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 1,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "PNG",
+        "b": "SYR",
+        "target": "AR",
+        "c_loc": 195,
+        "local_worsenings": 42,
+        "local_improvements": 6,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 195,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "PNG",
+        "b": "SYR",
+        "target": "NR",
+        "c_loc": 7,
+        "local_worsenings": 0,
+        "local_improvements": 4,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 7,
+        "h_dagger_nw": 0,
+        "h_dagger_nw_lb": 0,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      },
+      {
+        "kind": "random",
+        "a": "LIE",
+        "b": "SYR",
+        "target": "AR",
+        "c_loc": 211,
+        "local_worsenings": 49,
+        "local_improvements": 7,
+        "hard_nw_status": "INFEASIBLE",
+        "hard_nw_cost": null,
+        "h_dagger_nw": 2,
+        "h_dagger_nw_lb": 2,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 2,
+        "h_min_nw_lb": 1,
+        "h_min_nw_status": "TIME_LIMIT_FEASIBLE"
+      },
+      {
+        "kind": "random",
+        "a": "LIE",
+        "b": "SYR",
+        "target": "NR",
+        "c_loc": 27,
+        "local_worsenings": 12,
+        "local_improvements": 1,
+        "hard_nw_status": "OPTIMAL",
+        "hard_nw_cost": 30,
+        "h_dagger_nw": 1,
+        "h_dagger_nw_lb": 1,
+        "h_dagger_nw_status": "OPTIMAL",
+        "h_min_nw": 0,
+        "h_min_nw_lb": 0,
+        "h_min_nw_status": "OPTIMAL"
+      }
+    ],
+    "unga_dtrs_13_23_n_cr": 181,
+    "unga_dtrs_13_23_rows": [
+      {
+        "kind": "top",
+        "a": "NIC",
+        "b": "USA",
+        "target": "AR",
+        "D0": "268/325",
+        "c_loc": 320,
+        "local_chg": 142,
+        "local_worsenings": 132,
+        "local_improvements": 10,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 114,
+          "lb": 13,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": null,
+          "lb": null,
+          "status": "TIME_LIMIT"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 320
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "top",
+        "a": "NIC",
+        "b": "USA",
+        "target": "NR",
+        "D0": "268/325",
+        "c_loc": 103,
+        "local_chg": 34,
+        "local_worsenings": 32,
+        "local_improvements": 2,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 103
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 103
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "top",
+        "a": "IRN",
+        "b": "ISR",
+        "target": "AR",
+        "D0": "969/1300",
+        "c_loc": 268,
+        "local_chg": 138,
+        "local_worsenings": 136,
+        "local_improvements": 2,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 67,
+          "lb": 28,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 140,
+          "lb": 2,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 268
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "top",
+        "a": "IRN",
+        "b": "ISR",
+        "target": "NR",
+        "D0": "969/1300",
+        "c_loc": 52,
+        "local_chg": 8,
+        "local_worsenings": 8,
+        "local_improvements": 0,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 52
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 52
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "CHN",
+        "b": "USA",
+        "target": "AR",
+        "D0": "1019/1300",
+        "c_loc": 293,
+        "local_chg": 153,
+        "local_worsenings": 142,
+        "local_improvements": 11,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 120,
+          "lb": 56,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 382,
+          "lb": 18,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 293
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "CHN",
+        "b": "USA",
+        "target": "NR",
+        "D0": "1019/1300",
+        "c_loc": 77,
+        "local_chg": 26,
+        "local_worsenings": 24,
+        "local_improvements": 2,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 77
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 77
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "EGY",
+        "b": "ISR",
+        "target": "AR",
+        "D0": "451/650",
+        "c_loc": 235,
+        "local_chg": 163,
+        "local_worsenings": 159,
+        "local_improvements": 4,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 98,
+          "lb": 10,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 141,
+          "lb": 1,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "TIME_LIMIT_FEASIBLE",
+          "cost": 236
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "EGY",
+        "b": "ISR",
+        "target": "NR",
+        "D0": "451/650",
+        "c_loc": 18,
+        "local_chg": 5,
+        "local_worsenings": 5,
+        "local_improvements": 0,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 18
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 18
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "MRT",
+        "b": "USA",
+        "target": "AR",
+        "D0": "981/1300",
+        "c_loc": 274,
+        "local_chg": 180,
+        "local_worsenings": 169,
+        "local_improvements": 11,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 119,
+          "lb": 34,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 192,
+          "lb": 18,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 274
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "MRT",
+        "b": "USA",
+        "target": "NR",
+        "D0": "981/1300",
+        "c_loc": 58,
+        "local_chg": 25,
+        "local_worsenings": 24,
+        "local_improvements": 1,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 58
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 58
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "ECU",
+        "b": "USA",
+        "target": "AR",
+        "D0": "457/650",
+        "c_loc": 241,
+        "local_chg": 141,
+        "local_worsenings": 138,
+        "local_improvements": 3,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 183,
+          "lb": 12,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 134,
+          "lb": 13,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 241
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "ECU",
+        "b": "USA",
+        "target": "NR",
+        "D0": "457/650",
+        "c_loc": 24,
+        "local_chg": 5,
+        "local_worsenings": 5,
+        "local_improvements": 0,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 24
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 24
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "KAZ",
+        "b": "USA",
+        "target": "AR",
+        "D0": "487/650",
+        "c_loc": 271,
+        "local_chg": 165,
+        "local_worsenings": 155,
+        "local_improvements": 10,
+        "sym_hard": {
+          "status": "INFEASIBLE",
+          "cost": null
+        },
+        "sym_h_dagger": {
+          "obj": 186,
+          "lb": 22,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "sym_h_min": {
+          "obj": 177,
+          "lb": 19,
+          "status": "TIME_LIMIT_FEASIBLE"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 271
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      },
+      {
+        "kind": "random",
+        "a": "KAZ",
+        "b": "USA",
+        "target": "NR",
+        "D0": "487/650",
+        "c_loc": 54,
+        "local_chg": 32,
+        "local_worsenings": 31,
+        "local_improvements": 1,
+        "sym_hard": {
+          "status": "OPTIMAL",
+          "cost": 54
+        },
+        "sym_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "sym_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_hard": {
+          "status": "OPTIMAL",
+          "cost": 54
+        },
+        "nw_h_dagger": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        },
+        "nw_h_min": {
+          "obj": 0,
+          "lb": 0,
+          "status": "OPTIMAL"
+        }
+      }
+    ]
+  },
+  "total_wall_seconds": 254.68,
+  "endogeneity_and_dtrs": {
+    "quantile_endogeneity": {
+      "unga_mask": {
+        "n_sampled": 38,
+        "beta0": "13/174",
+        "alpha0": "381/1106",
+        "mod_abs_delta_beta": {
+          "n": 38,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0003,
+          "q3": 0.0008,
+          "max": 0.0015,
+          "iqr": 0.0008,
+          "mean": 0.0005
+        },
+        "mod_abs_delta_alpha": {
+          "n": 38,
+          "min": 0.0,
+          "q1": 0.0003,
+          "median": 0.0007,
+          "q3": 0.002,
+          "max": 0.0049,
+          "iqr": 0.0017,
+          "mean": 0.0013
+        },
+        "mod_still_ar_under_post_quantile": 38,
+        "del_feasible": 38,
+        "del_collapsed_below_mmin": 0,
+        "del_abs_delta_beta": {
+          "n": 38,
+          "min": 0.0025,
+          "q1": 0.0123,
+          "median": 0.0198,
+          "q3": 0.0267,
+          "max": 0.0368,
+          "iqr": 0.0145,
+          "mean": 0.0191
+        },
+        "del_abs_delta_alpha": {
+          "n": 38,
+          "min": 0.0189,
+          "q1": 0.1136,
+          "median": 0.1408,
+          "q3": 0.1652,
+          "max": 0.1939,
+          "iqr": 0.0516,
+          "mean": 0.1331
+        },
+        "del_still_ar_under_post_quantile": 2,
+        "del_tight002_feasible": 38,
+        "del_tight002_still_ar_under_post_quantile": 15,
+        "fra_pak_tight002_witness": {
+          "post_degree": "19/348",
+          "recomputed_beta": "7/150"
+        }
+      },
+      "uci_mask_m5": {
+        "n_sampled": 40,
+        "beta0": "1/3",
+        "alpha0": "9/11",
+        "mod_abs_delta_beta": {
+          "n": 40,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 0.0,
+          "iqr": 0.0,
+          "mean": 0.0
+        },
+        "mod_abs_delta_alpha": {
+          "n": 40,
+          "min": 0.0,
+          "q1": 0.0057,
+          "median": 0.0057,
+          "q3": 0.0057,
+          "max": 0.0057,
+          "iqr": 0.0,
+          "mean": 0.0051
+        },
+        "mod_still_ar_under_post_quantile": 40,
+        "del_feasible": 35,
+        "del_collapsed_below_mmin": 20,
+        "del_abs_delta_beta": {
+          "n": 35,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0667,
+          "max": 0.3333,
+          "iqr": 0.0667,
+          "mean": 0.0531
+        },
+        "del_abs_delta_alpha": {
+          "n": 35,
+          "min": 0.0152,
+          "q1": 0.0182,
+          "median": 0.1818,
+          "q3": 0.1818,
+          "max": 0.1818,
+          "iqr": 0.1636,
+          "mean": 0.1054
+        },
+        "del_still_ar_under_post_quantile": 34,
+        "del_tight002_feasible": null,
+        "del_tight002_still_ar_under_post_quantile": null,
+        "fra_pak_tight002_witness": null
+      }
+    },
+    "unga_dtrs_regimes": {
+      "dtrs_13_23": {
+        "losses": [
+          0,
+          2,
+          6,
+          6,
+          2,
+          0
+        ],
+        "beta": "1/3",
+        "alpha": "2/3",
+        "counts": {
+          "AR": 16243,
+          "NR": 2043,
+          "CR": 242,
+          "total": 18528
+        },
+        "ar_k": {
+          "n": 242,
+          "min": 57.0,
+          "q1": 205.0,
+          "median": 226.0,
+          "q3": 255.0,
+          "max": 316.0,
+          "iqr": 50.0,
+          "mean": 223.7645
+        },
+        "nr_k": {
+          "n": 242,
+          "min": 1.0,
+          "q1": 23.0,
+          "median": 34.0,
+          "q3": 55.0,
+          "max": 109.0,
+          "iqr": 32.0,
+          "mean": 38.4174
+        },
+        "ar_touch_share": {
+          "n": 242,
+          "min": 0.3347,
+          "q1": 0.3757,
+          "median": 0.3962,
+          "q3": 0.4265,
+          "max": 0.5193,
+          "iqr": 0.0508,
+          "mean": 0.4018
+        }
+      },
+      "dtrs_14_12": {
+        "losses": [
+          0,
+          3,
+          6,
+          4,
+          1,
+          0
+        ],
+        "beta": "1/4",
+        "alpha": "1/2",
+        "counts": {
+          "AR": 12106,
+          "NR": 6103,
+          "CR": 319,
+          "total": 18528
+        },
+        "ar_k": {
+          "n": 319,
+          "min": 37.0,
+          "q1": 198.0,
+          "median": 261.0,
+          "q3": 295.5,
+          "max": 368.0,
+          "iqr": 97.5,
+          "mean": 243.4984
+        },
+        "nr_k": {
+          "n": 319,
+          "min": 1.0,
+          "q1": 79.5,
+          "median": 122.0,
+          "q3": 146.0,
+          "max": 213.0,
+          "iqr": 66.5,
+          "mean": 108.5862
+        },
+        "ar_touch_share": {
+          "n": 319,
+          "min": 0.25,
+          "q1": 0.4191,
+          "median": 0.4661,
+          "q3": 0.5004,
+          "max": 0.6032,
+          "iqr": 0.0812,
+          "mean": 0.4459
+        }
+      }
+    }
+  },
+  "semantic_unga_topics": {
+    "common_1443_comparison": {
+      "resolution_touch_share": {
+        "n": 1443,
+        "min": 0.2709,
+        "q1": 0.3319,
+        "median": 0.3716,
+        "q3": 0.4455,
+        "max": 0.7788,
+        "iqr": 0.1136,
+        "mean": 0.4214
+      },
+      "topic_count_share": {
+        "n": 1443,
+        "min": 0.1232,
+        "q1": 0.1667,
+        "median": 0.2011,
+        "q3": 0.3266,
+        "max": 0.6358,
+        "iqr": 0.1599,
+        "mean": 0.26
+      },
+      "topic_weight_share": {
+        "n": 1443,
+        "min": 0.2783,
+        "q1": 0.3514,
+        "median": 0.3897,
+        "q3": 0.4937,
+        "max": 0.8443,
+        "iqr": 0.1424,
+        "mean": 0.4482
+      },
+      "weight_minus_res_share": {
+        "n": 1443,
+        "min": -0.1443,
+        "q1": 0.003,
+        "median": 0.0256,
+        "q3": 0.053,
+        "max": 0.1804,
+        "iqr": 0.0499,
+        "mean": 0.0268
+      }
+    },
+    "regime_studies": {
+      "quantile": {
+        "beta": "21/325",
+        "alpha": "43/130",
+        "n_cr": 1854,
+        "mag_mod_cost": {
+          "n": 1854,
+          "min": 17.0,
+          "q1": 40.0,
+          "median": 44.0,
+          "q3": 60.0,
+          "max": 190.0,
+          "iqr": 20.0,
+          "mean": 59.6877
+        },
+        "mag_mix_cost": {
+          "n": 1854,
+          "min": 11.0,
+          "q1": 27.0,
+          "median": 30.0,
+          "q3": 42.0,
+          "max": 131.0,
+          "iqr": 15.0,
+          "mean": 40.8878
+        },
+        "mag_strict_saves": 1854,
+        "mag_strict_saves_pct": 100.0,
+        "mix_operator_counts": {
+          "mod": 21573,
+          "del": 51167,
+          "rew_half": 0,
+          "rew_double": 653
+        },
+        "core_lock_regimes": {
+          "mod_feasible": 1707,
+          "rescued_by_rew_double": 0,
+          "deadlocked": 90,
+          "rescued_only_by_rew_double": 57
+        },
+        "exemplars": [
+          {
+            "pair": "BLR--USA",
+            "d0": 0.802,
+            "m_topics": 173,
+            "total_shared_weight": 649,
+            "unit_k": 105,
+            "unit_forced_count": 79,
+            "unit_n_min_supports": "244776736063170675",
+            "unit_topic_share": 0.6069,
+            "unit_weight_share": 0.8089,
+            "mag_mod_cost": 188,
+            "mag_mix_cost": 131,
+            "n_locked_core_topics": 2,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 224,
+            "locked_mix_cost": 150
+          },
+          {
+            "pair": "CHN--USA",
+            "d0": 0.8045,
+            "m_topics": 173,
+            "total_shared_weight": 647,
+            "unit_k": 100,
+            "unit_forced_count": 73,
+            "unit_n_min_supports": "178987736605878900",
+            "unit_topic_share": 0.578,
+            "unit_weight_share": 0.779,
+            "mag_mod_cost": 185,
+            "mag_mix_cost": 128,
+            "n_locked_core_topics": 4,
+            "locked_regime": "rescued_only_by_rew_double",
+            "locked_mod_cost": null,
+            "locked_mix_cost": 255
+          },
+          {
+            "pair": "CUB--USA",
+            "d0": 0.8305,
+            "m_topics": 173,
+            "total_shared_weight": 649,
+            "unit_k": 102,
+            "unit_forced_count": 81,
+            "unit_n_min_supports": "5189902721473470",
+            "unit_topic_share": 0.5896,
+            "unit_weight_share": 0.8028,
+            "mag_mod_cost": 189,
+            "mag_mix_cost": 131,
+            "n_locked_core_topics": 5,
+            "locked_regime": "deadlocked",
+            "locked_mod_cost": null,
+            "locked_mix_cost": null
+          },
+          {
+            "pair": "IRN--ISR",
+            "d0": 0.76,
+            "m_topics": 137,
+            "total_shared_weight": 600,
+            "unit_k": 66,
+            "unit_forced_count": 66,
+            "unit_n_min_supports": "1",
+            "unit_topic_share": 0.4818,
+            "unit_weight_share": 0.7217,
+            "mag_mod_cost": 125,
+            "mag_mix_cost": 87,
+            "n_locked_core_topics": 5,
+            "locked_regime": "deadlocked",
+            "locked_mod_cost": null,
+            "locked_mix_cost": null
+          },
+          {
+            "pair": "NIC--USA",
+            "d0": 0.8313,
+            "m_topics": 165,
+            "total_shared_weight": 640,
+            "unit_k": 98,
+            "unit_forced_count": 78,
+            "unit_n_min_supports": "2696565470128530",
+            "unit_topic_share": 0.5939,
+            "unit_weight_share": 0.7969,
+            "mag_mod_cost": 183,
+            "mag_mix_cost": 127,
+            "n_locked_core_topics": 5,
+            "locked_regime": "deadlocked",
+            "locked_mod_cost": null,
+            "locked_mix_cost": null
+          },
+          {
+            "pair": "PRK--USA",
+            "d0": 0.8315,
+            "m_topics": 162,
+            "total_shared_weight": 623,
+            "unit_k": 103,
+            "unit_forced_count": 77,
+            "unit_n_min_supports": "202313895614751375",
+            "unit_topic_share": 0.6358,
+            "unit_weight_share": 0.8299,
+            "mag_mod_cost": 185,
+            "mag_mix_cost": 130,
+            "n_locked_core_topics": 4,
+            "locked_regime": "deadlocked",
+            "locked_mod_cost": null,
+            "locked_mix_cost": null
+          },
+          {
+            "pair": "RUS--USA",
+            "d0": 0.7646,
+            "m_topics": 174,
+            "total_shared_weight": 650,
+            "unit_k": 98,
+            "unit_forced_count": 71,
+            "unit_n_min_supports": "661197709405618476",
+            "unit_topic_share": 0.5632,
+            "unit_weight_share": 0.7385,
+            "mag_mod_cost": 180,
+            "mag_mix_cost": 124,
+            "n_locked_core_topics": 2,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 216,
+            "locked_mix_cost": 144
+          },
+          {
+            "pair": "SYR--USA",
+            "d0": 0.8721,
+            "m_topics": 148,
+            "total_shared_weight": 610,
+            "unit_k": 93,
+            "unit_forced_count": 82,
+            "unit_n_min_supports": "17417133617",
+            "unit_topic_share": 0.6284,
+            "unit_weight_share": 0.8443,
+            "mag_mod_cost": 170,
+            "mag_mix_cost": 122,
+            "n_locked_core_topics": 3,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 240,
+            "locked_mix_cost": 199
+          }
+        ]
+      },
+      "dtrs_13_23": {
+        "beta": "1/3",
+        "alpha": "2/3",
+        "n_cr": 264,
+        "mag_mod_cost": {
+          "n": 264,
+          "min": 28.0,
+          "q1": 40.75,
+          "median": 46.0,
+          "q3": 53.0,
+          "max": 68.0,
+          "iqr": 12.25,
+          "mean": 47.072
+        },
+        "mag_mix_cost": {
+          "n": 264,
+          "min": 25.0,
+          "q1": 34.0,
+          "median": 38.0,
+          "q3": 44.0,
+          "max": 59.0,
+          "iqr": 10.0,
+          "mean": 39.5189
+        },
+        "mag_strict_saves": 264,
+        "mag_strict_saves_pct": 100.0,
+        "mix_operator_counts": {
+          "mod": 1953,
+          "del": 6463,
+          "rew_half": 0,
+          "rew_double": 358
+        },
+        "core_lock_regimes": {
+          "mod_feasible": 264,
+          "rescued_by_rew_double": 0,
+          "deadlocked": 0
+        },
+        "exemplars": [
+          {
+            "pair": "BLR--USA",
+            "d0": 0.802,
+            "m_topics": 173,
+            "total_shared_weight": 649,
+            "unit_k": 30,
+            "unit_forced_count": 14,
+            "unit_n_min_supports": "17",
+            "unit_topic_share": 0.1734,
+            "unit_weight_share": 0.47,
+            "mag_mod_cost": 60,
+            "mag_mix_cost": 53,
+            "n_locked_core_topics": 2,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 63,
+            "locked_mix_cost": 56
+          },
+          {
+            "pair": "CHN--USA",
+            "d0": 0.8045,
+            "m_topics": 173,
+            "total_shared_weight": 647,
+            "unit_k": 30,
+            "unit_forced_count": 14,
+            "unit_n_min_supports": "74613",
+            "unit_topic_share": 0.1734,
+            "unit_weight_share": 0.4714,
+            "mag_mod_cost": 60,
+            "mag_mix_cost": 52,
+            "n_locked_core_topics": 4,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 68,
+            "locked_mix_cost": 63
+          },
+          {
+            "pair": "CUB--USA",
+            "d0": 0.8305,
+            "m_topics": 173,
+            "total_shared_weight": 649,
+            "unit_k": 33,
+            "unit_forced_count": 14,
+            "unit_n_min_supports": "177100",
+            "unit_topic_share": 0.1908,
+            "unit_weight_share": 0.4977,
+            "mag_mod_cost": 66,
+            "mag_mix_cost": 57,
+            "n_locked_core_topics": 5,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 80,
+            "locked_mix_cost": 77
+          },
+          {
+            "pair": "IRN--ISR",
+            "d0": 0.76,
+            "m_topics": 137,
+            "total_shared_weight": 600,
+            "unit_k": 24,
+            "unit_forced_count": 7,
+            "unit_n_min_supports": "60645188",
+            "unit_topic_share": 0.1752,
+            "unit_weight_share": 0.4333,
+            "mag_mod_cost": 47,
+            "mag_mix_cost": 40,
+            "n_locked_core_topics": 5,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 58,
+            "locked_mix_cost": 51
+          },
+          {
+            "pair": "NIC--USA",
+            "d0": 0.8313,
+            "m_topics": 165,
+            "total_shared_weight": 640,
+            "unit_k": 33,
+            "unit_forced_count": 8,
+            "unit_n_min_supports": "99291644",
+            "unit_topic_share": 0.2,
+            "unit_weight_share": 0.5047,
+            "mag_mod_cost": 65,
+            "mag_mix_cost": 56,
+            "n_locked_core_topics": 5,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 79,
+            "locked_mix_cost": 76
+          },
+          {
+            "pair": "PRK--USA",
+            "d0": 0.8315,
+            "m_topics": 162,
+            "total_shared_weight": 623,
+            "unit_k": 31,
+            "unit_forced_count": 8,
+            "unit_n_min_supports": "151798",
+            "unit_topic_share": 0.1914,
+            "unit_weight_share": 0.5056,
+            "mag_mod_cost": 61,
+            "mag_mix_cost": 54,
+            "n_locked_core_topics": 4,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 69,
+            "locked_mix_cost": 66
+          },
+          {
+            "pair": "RUS--USA",
+            "d0": 0.7646,
+            "m_topics": 174,
+            "total_shared_weight": 650,
+            "unit_k": 26,
+            "unit_forced_count": 8,
+            "unit_n_min_supports": "1026478",
+            "unit_topic_share": 0.1494,
+            "unit_weight_share": 0.4385,
+            "mag_mod_cost": 51,
+            "mag_mix_cost": 45,
+            "n_locked_core_topics": 2,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 54,
+            "locked_mix_cost": 48
+          },
+          {
+            "pair": "SYR--USA",
+            "d0": 0.8721,
+            "m_topics": 148,
+            "total_shared_weight": 610,
+            "unit_k": 34,
+            "unit_forced_count": 12,
+            "unit_n_min_supports": "747362",
+            "unit_topic_share": 0.2297,
+            "unit_weight_share": 0.541,
+            "mag_mod_cost": 68,
+            "mag_mix_cost": 59,
+            "n_locked_core_topics": 3,
+            "locked_regime": "mod_feasible",
+            "locked_mod_cost": 75,
+            "locked_mix_cost": 69
+          }
+        ]
+      }
+    },
+    "matched_264_lock8_by_beta": {
+      "quantile_beta_21_325": {
+        "mod_feasible": 120,
+        "rescued_only_by_rew_double": 54,
+        "infeasible": 90
+      },
+      "dtrs_beta_1_3": {
+        "mod_feasible": 264,
+        "rescued_only_by_rew_double": 0,
+        "infeasible": 0
+      }
+    },
+    "quantile_1854_lock_min_votes_sensitivity": {
+      "6": {
+        "mod_feasible": 759,
+        "rescued_only_by_rew_double": 633,
+        "infeasible": 462
+      },
+      "8": {
+        "mod_feasible": 1707,
+        "rescued_only_by_rew_double": 57,
+        "infeasible": 90
+      },
+      "10": {
+        "mod_feasible": 1771,
+        "rescued_only_by_rew_double": 22,
+        "infeasible": 61
+      }
+    }
+  }
+}

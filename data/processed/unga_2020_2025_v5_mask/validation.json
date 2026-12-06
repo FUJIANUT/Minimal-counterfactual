@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "shape": [
+    193,
+    650
+  ],
+  "rating_counts": {
+    "-1": 8238,
+    "0": 23363,
+    "1": 93849
+  },
+  "observed_cells": 114089,
+  "unobserved_cells": 11361,
+  "missing_fraction": 0.09056197688322043,
+  "checks": {
+    "ratings_are_ternary": true,
+    "mask_matches_matrix": true,
+    "agent_ids_unique": true,
+    "issue_ids_unique": true,
+    "weights_positive": true
+  }
+}
